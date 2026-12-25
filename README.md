@@ -14,11 +14,12 @@ The settings apply to players and AI across all 24 playable civilizations.
 | Home City decks | Up to 40 cards, with 10 per Age. Normal shipment costs and repeat limits still apply. |
 | Buildings | 99 per limited building type once unlocked. |
 | Units | 200 per limited unit type. Shared limits still apply, and unlimited units stay unlimited. |
-| Natural resources | 5× the stock in trees, mines, berry bushes, hunts and fish. Livestock start with 5× their usual stock and have 5× the capacity. |
+| Trees | 3,000 wood per tree. Mango groves hold 25,000 wood. |
+| Other natural resources | 5× the stock in mines, berry bushes, hunts and fish. Livestock start with 5× their usual stock and have 5× the capacity. |
 | Gathering | 2× the usual gathering speed, including villagers and fishing boats. Resource upgrades still apply. |
 | Passive income | 2× automatic income from sources including banks, factories, trade routes and trickle cards. |
 
-For example, a standard tree holds **1,500 wood** instead of 300. A standard settler chops **1 wood per second** before upgrades, so the tree lasts 2.5 times as long with the same number of settlers.
+A standard settler chops **1 wood per second** before upgrades. With 3,000 wood available, a standard tree lasts five times as long as in the base game with the same number of settlers.
 
 ## Installation
 
@@ -32,6 +33,7 @@ For example, a standard tree holds **1,500 wood** instead of 300. A standard set
 ### Quick check
 
 - At the start of the match, the population display should show **500** as the capacity.
+- Select an untouched tree. It should show **3,000 wood**.
 - Select an untouched standard berry bush. It should contain **5,000 food**.
 - Open **Home City → Deck Builder** to check the 40-card limit. Existing decks keep the cards you chose.
 

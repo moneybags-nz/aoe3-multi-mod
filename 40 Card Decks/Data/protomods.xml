@@ -1763,7 +1763,7 @@
     <gatherratemultiplier>2.0000</gatherratemultiplier>
   </Unit>
   <Unit name="deTreeAcacia" mergeMode="modify">
-    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <initialresource resourcetype="Wood">3000.0000</initialresource>
     <gatherratemultiplier>2.0000</gatherratemultiplier>
   </Unit>
   <Unit name="deTreeBaobab" mergeMode="modify">
@@ -1771,15 +1771,15 @@
     <gatherratemultiplier>2.0000</gatherratemultiplier>
   </Unit>
   <Unit name="deTreeCypress" mergeMode="modify">
-    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <initialresource resourcetype="Wood">3000.0000</initialresource>
     <gatherratemultiplier>2.0000</gatherratemultiplier>
   </Unit>
   <Unit name="deTreeDoumPalm" mergeMode="modify">
-    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <initialresource resourcetype="Wood">3000.0000</initialresource>
     <gatherratemultiplier>2.0000</gatherratemultiplier>
   </Unit>
   <Unit name="deTreeFanPalm" mergeMode="modify">
-    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <initialresource resourcetype="Wood">3000.0000</initialresource>
     <gatherratemultiplier>2.0000</gatherratemultiplier>
   </Unit>
   <Unit name="deTreeFig" mergeMode="modify">
@@ -1787,23 +1787,23 @@
     <gatherratemultiplier>2.0000</gatherratemultiplier>
   </Unit>
   <Unit name="deTreeMangrove" mergeMode="modify">
-    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <initialresource resourcetype="Wood">3000.0000</initialresource>
     <gatherratemultiplier>2.0000</gatherratemultiplier>
   </Unit>
   <Unit name="deTreeNileBank" mergeMode="modify">
-    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <initialresource resourcetype="Wood">3000.0000</initialresource>
     <gatherratemultiplier>2.0000</gatherratemultiplier>
   </Unit>
   <Unit name="deTreePoplar" mergeMode="modify">
-    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <initialresource resourcetype="Wood">3000.0000</initialresource>
     <gatherratemultiplier>2.0000</gatherratemultiplier>
   </Unit>
   <Unit name="deTreeSaharanCypress" mergeMode="modify">
-    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <initialresource resourcetype="Wood">3000.0000</initialresource>
     <gatherratemultiplier>2.0000</gatherratemultiplier>
   </Unit>
   <Unit name="deTreeSenegaliaLaeta" mergeMode="modify">
-    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <initialresource resourcetype="Wood">3000.0000</initialresource>
     <gatherratemultiplier>2.0000</gatherratemultiplier>
   </Unit>
   <Unit name="deUnknownGoldCattle" mergeMode="modify">
@@ -1927,123 +1927,123 @@
     <gatherratemultiplier>2.0000</gatherratemultiplier>
   </Unit>
   <Unit name="TreeAfrica" mergeMode="modify">
-    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <initialresource resourcetype="Wood">3000.0000</initialresource>
     <gatherratemultiplier>2.0000</gatherratemultiplier>
   </Unit>
   <Unit name="TreeAmazon" mergeMode="modify">
-    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <initialresource resourcetype="Wood">3000.0000</initialresource>
     <gatherratemultiplier>2.0000</gatherratemultiplier>
   </Unit>
   <Unit name="TreeAndes" mergeMode="modify">
-    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <initialresource resourcetype="Wood">3000.0000</initialresource>
     <gatherratemultiplier>2.0000</gatherratemultiplier>
   </Unit>
   <Unit name="TreeAraucania" mergeMode="modify">
-    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <initialresource resourcetype="Wood">3000.0000</initialresource>
     <gatherratemultiplier>2.0000</gatherratemultiplier>
   </Unit>
   <Unit name="TreeBayou" mergeMode="modify">
-    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <initialresource resourcetype="Wood">3000.0000</initialresource>
     <gatherratemultiplier>2.0000</gatherratemultiplier>
   </Unit>
   <Unit name="TreeBayouMarsh" mergeMode="modify">
-    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <initialresource resourcetype="Wood">3000.0000</initialresource>
     <gatherratemultiplier>2.0000</gatherratemultiplier>
   </Unit>
   <Unit name="TreeBayouMarshSkirmish" mergeMode="modify">
-    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <initialresource resourcetype="Wood">3000.0000</initialresource>
     <gatherratemultiplier>2.0000</gatherratemultiplier>
   </Unit>
   <Unit name="TreeCaribbean" mergeMode="modify">
-    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <initialresource resourcetype="Wood">3000.0000</initialresource>
     <gatherratemultiplier>2.0000</gatherratemultiplier>
   </Unit>
   <Unit name="TreeCarolinaGrass" mergeMode="modify">
-    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <initialresource resourcetype="Wood">3000.0000</initialresource>
     <gatherratemultiplier>2.0000</gatherratemultiplier>
   </Unit>
   <Unit name="TreeCarolinaMarsh" mergeMode="modify">
-    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <initialresource resourcetype="Wood">3000.0000</initialresource>
     <gatherratemultiplier>2.0000</gatherratemultiplier>
   </Unit>
   <Unit name="TreeChristmas" mergeMode="modify">
-    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <initialresource resourcetype="Wood">3000.0000</initialresource>
     <gatherratemultiplier>2.0000</gatherratemultiplier>
   </Unit>
   <Unit name="TreeGreatLakes" mergeMode="modify">
-    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <initialresource resourcetype="Wood">3000.0000</initialresource>
     <gatherratemultiplier>2.0000</gatherratemultiplier>
   </Unit>
   <Unit name="TreeGreatLakesSnow" mergeMode="modify">
-    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <initialresource resourcetype="Wood">3000.0000</initialresource>
     <gatherratemultiplier>2.0000</gatherratemultiplier>
   </Unit>
   <Unit name="TreeGreatPlains" mergeMode="modify">
-    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <initialresource resourcetype="Wood">3000.0000</initialresource>
     <gatherratemultiplier>2.0000</gatherratemultiplier>
   </Unit>
   <Unit name="TreeJuniper" mergeMode="modify">
-    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <initialresource resourcetype="Wood">3000.0000</initialresource>
     <gatherratemultiplier>2.0000</gatherratemultiplier>
   </Unit>
   <Unit name="TreeKapok" mergeMode="modify">
-    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <initialresource resourcetype="Wood">3000.0000</initialresource>
     <gatherratemultiplier>2.0000</gatherratemultiplier>
   </Unit>
   <Unit name="TreeMadrone" mergeMode="modify">
-    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <initialresource resourcetype="Wood">3000.0000</initialresource>
     <gatherratemultiplier>2.0000</gatherratemultiplier>
   </Unit>
   <Unit name="TreeNewEngland" mergeMode="modify">
-    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <initialresource resourcetype="Wood">3000.0000</initialresource>
     <gatherratemultiplier>2.0000</gatherratemultiplier>
   </Unit>
   <Unit name="TreeNewEnglandSnow" mergeMode="modify">
-    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <initialresource resourcetype="Wood">3000.0000</initialresource>
     <gatherratemultiplier>2.0000</gatherratemultiplier>
   </Unit>
   <Unit name="TreeNorthwestTerritory" mergeMode="modify">
-    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <initialresource resourcetype="Wood">3000.0000</initialresource>
     <gatherratemultiplier>2.0000</gatherratemultiplier>
   </Unit>
   <Unit name="TreePaintedDesert" mergeMode="modify">
-    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <initialresource resourcetype="Wood">3000.0000</initialresource>
     <gatherratemultiplier>2.0000</gatherratemultiplier>
   </Unit>
   <Unit name="TreePampas" mergeMode="modify">
-    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <initialresource resourcetype="Wood">3000.0000</initialresource>
     <gatherratemultiplier>2.0000</gatherratemultiplier>
   </Unit>
   <Unit name="TreePatagoniaDirt" mergeMode="modify">
-    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <initialresource resourcetype="Wood">3000.0000</initialresource>
     <gatherratemultiplier>2.0000</gatherratemultiplier>
   </Unit>
   <Unit name="TreePatagoniaShoreline" mergeMode="modify">
-    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <initialresource resourcetype="Wood">3000.0000</initialresource>
     <gatherratemultiplier>2.0000</gatherratemultiplier>
   </Unit>
   <Unit name="TreePatagoniaSnow" mergeMode="modify">
-    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <initialresource resourcetype="Wood">3000.0000</initialresource>
     <gatherratemultiplier>2.0000</gatherratemultiplier>
   </Unit>
   <Unit name="TreePinonPine" mergeMode="modify">
-    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <initialresource resourcetype="Wood">3000.0000</initialresource>
     <gatherratemultiplier>2.0000</gatherratemultiplier>
   </Unit>
   <Unit name="TreePolyepis" mergeMode="modify">
-    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <initialresource resourcetype="Wood">3000.0000</initialresource>
     <gatherratemultiplier>2.0000</gatherratemultiplier>
   </Unit>
   <Unit name="TreePonderosaPine" mergeMode="modify">
-    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <initialresource resourcetype="Wood">3000.0000</initialresource>
     <gatherratemultiplier>2.0000</gatherratemultiplier>
   </Unit>
   <Unit name="TreePuya" mergeMode="modify">
-    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <initialresource resourcetype="Wood">3000.0000</initialresource>
     <gatherratemultiplier>2.0000</gatherratemultiplier>
   </Unit>
   <Unit name="TreeRedwood" mergeMode="modify">
-    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <initialresource resourcetype="Wood">3000.0000</initialresource>
     <gatherratemultiplier>2.0000</gatherratemultiplier>
   </Unit>
   <Unit name="TreeRedwoodChonky" mergeMode="modify">
@@ -2051,39 +2051,39 @@
     <gatherratemultiplier>2.0000</gatherratemultiplier>
   </Unit>
   <Unit name="TreeRockies" mergeMode="modify">
-    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <initialresource resourcetype="Wood">3000.0000</initialresource>
     <gatherratemultiplier>2.0000</gatherratemultiplier>
   </Unit>
   <Unit name="TreeRockiesSnow" mergeMode="modify">
-    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <initialresource resourcetype="Wood">3000.0000</initialresource>
     <gatherratemultiplier>2.0000</gatherratemultiplier>
   </Unit>
   <Unit name="TreeSaguenay" mergeMode="modify">
-    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <initialresource resourcetype="Wood">3000.0000</initialresource>
     <gatherratemultiplier>2.0000</gatherratemultiplier>
   </Unit>
   <Unit name="TreeSonora" mergeMode="modify">
-    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <initialresource resourcetype="Wood">3000.0000</initialresource>
     <gatherratemultiplier>2.0000</gatherratemultiplier>
   </Unit>
   <Unit name="TreeTexas" mergeMode="modify">
-    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <initialresource resourcetype="Wood">3000.0000</initialresource>
     <gatherratemultiplier>2.0000</gatherratemultiplier>
   </Unit>
   <Unit name="TreeTexasDirt" mergeMode="modify">
-    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <initialresource resourcetype="Wood">3000.0000</initialresource>
     <gatherratemultiplier>2.0000</gatherratemultiplier>
   </Unit>
   <Unit name="TreeYucatan" mergeMode="modify">
-    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <initialresource resourcetype="Wood">3000.0000</initialresource>
     <gatherratemultiplier>2.0000</gatherratemultiplier>
   </Unit>
   <Unit name="TreeYukon" mergeMode="modify">
-    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <initialresource resourcetype="Wood">3000.0000</initialresource>
     <gatherratemultiplier>2.0000</gatherratemultiplier>
   </Unit>
   <Unit name="TreeYukonSnow" mergeMode="modify">
-    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <initialresource resourcetype="Wood">3000.0000</initialresource>
     <gatherratemultiplier>2.0000</gatherratemultiplier>
   </Unit>
   <Unit name="Turkey" mergeMode="modify">
@@ -2174,87 +2174,87 @@
     <gatherratemultiplier>2.0000</gatherratemultiplier>
   </Unit>
   <Unit name="ypTreeAshoka" mergeMode="modify">
-    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <initialresource resourcetype="Wood">3000.0000</initialresource>
     <gatherratemultiplier>2.0000</gatherratemultiplier>
   </Unit>
   <Unit name="ypTreeBamboo" mergeMode="modify">
-    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <initialresource resourcetype="Wood">3000.0000</initialresource>
     <gatherratemultiplier>2.0000</gatherratemultiplier>
   </Unit>
   <Unit name="ypTreeBorneo" mergeMode="modify">
-    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <initialresource resourcetype="Wood">3000.0000</initialresource>
     <gatherratemultiplier>2.0000</gatherratemultiplier>
   </Unit>
   <Unit name="ypTreeBorneoCanopy" mergeMode="modify">
-    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <initialresource resourcetype="Wood">3000.0000</initialresource>
     <gatherratemultiplier>2.0000</gatherratemultiplier>
   </Unit>
   <Unit name="ypTreeBorneoPalm" mergeMode="modify">
-    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <initialresource resourcetype="Wood">3000.0000</initialresource>
     <gatherratemultiplier>2.0000</gatherratemultiplier>
   </Unit>
   <Unit name="ypTreeCeylon" mergeMode="modify">
-    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <initialresource resourcetype="Wood">3000.0000</initialresource>
     <gatherratemultiplier>2.0000</gatherratemultiplier>
   </Unit>
   <Unit name="ypTreeCoastalJapan" mergeMode="modify">
-    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <initialresource resourcetype="Wood">3000.0000</initialresource>
     <gatherratemultiplier>2.0000</gatherratemultiplier>
   </Unit>
   <Unit name="ypTreeDeccan" mergeMode="modify">
-    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <initialresource resourcetype="Wood">3000.0000</initialresource>
     <gatherratemultiplier>2.0000</gatherratemultiplier>
   </Unit>
   <Unit name="ypTreeEucalyptus" mergeMode="modify">
-    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <initialresource resourcetype="Wood">3000.0000</initialresource>
     <gatherratemultiplier>2.0000</gatherratemultiplier>
   </Unit>
   <Unit name="ypTreeGinkgo" mergeMode="modify">
-    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <initialresource resourcetype="Wood">3000.0000</initialresource>
     <gatherratemultiplier>2.0000</gatherratemultiplier>
   </Unit>
   <Unit name="ypTreeHemlock" mergeMode="modify">
-    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <initialresource resourcetype="Wood">3000.0000</initialresource>
     <gatherratemultiplier>2.0000</gatherratemultiplier>
   </Unit>
   <Unit name="ypTreeHimalayas" mergeMode="modify">
-    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <initialresource resourcetype="Wood">3000.0000</initialresource>
     <gatherratemultiplier>2.0000</gatherratemultiplier>
   </Unit>
   <Unit name="ypTreeJapaneseMaple" mergeMode="modify">
-    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <initialresource resourcetype="Wood">3000.0000</initialresource>
     <gatherratemultiplier>2.0000</gatherratemultiplier>
   </Unit>
   <Unit name="ypTreeJapaneseMapleWinter" mergeMode="modify">
-    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <initialresource resourcetype="Wood">3000.0000</initialresource>
     <gatherratemultiplier>2.0000</gatherratemultiplier>
   </Unit>
   <Unit name="ypTreeJapanesePine" mergeMode="modify">
-    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <initialresource resourcetype="Wood">3000.0000</initialresource>
     <gatherratemultiplier>2.0000</gatherratemultiplier>
   </Unit>
   <Unit name="ypTreeJapanesePineWinter" mergeMode="modify">
-    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <initialresource resourcetype="Wood">3000.0000</initialresource>
     <gatherratemultiplier>2.0000</gatherratemultiplier>
   </Unit>
   <Unit name="ypTreeMongolia" mergeMode="modify">
-    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <initialresource resourcetype="Wood">3000.0000</initialresource>
     <gatherratemultiplier>2.0000</gatherratemultiplier>
   </Unit>
   <Unit name="ypTreeMongolianFir" mergeMode="modify">
-    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <initialresource resourcetype="Wood">3000.0000</initialresource>
     <gatherratemultiplier>2.0000</gatherratemultiplier>
   </Unit>
   <Unit name="ypTreeSaxaul" mergeMode="modify">
-    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <initialresource resourcetype="Wood">3000.0000</initialresource>
     <gatherratemultiplier>2.0000</gatherratemultiplier>
   </Unit>
   <Unit name="ypTreeSpruce" mergeMode="modify">
-    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <initialresource resourcetype="Wood">3000.0000</initialresource>
     <gatherratemultiplier>2.0000</gatherratemultiplier>
   </Unit>
   <Unit name="ypTreeYellowRiver" mergeMode="modify">
-    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <initialresource resourcetype="Wood">3000.0000</initialresource>
     <gatherratemultiplier>2.0000</gatherratemultiplier>
   </Unit>
   <Unit name="ypWaterBuffalo" mergeMode="modify">
