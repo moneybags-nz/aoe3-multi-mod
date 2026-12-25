@@ -1,0 +1,6 @@
+<tacticsmods>
+  <action>
+    <name>AreaGatherCrateGeneric</name>
+    <modifyamount>8.0</modifyamount>
+  </action>
+</tacticsmods>

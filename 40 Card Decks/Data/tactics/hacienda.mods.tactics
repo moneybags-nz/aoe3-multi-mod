@@ -1,0 +1,10 @@
+<tacticsmods>
+  <action>
+    <name stringid="91721">AreaGatherCrate</name>
+    <modifyamount>20.0</modifyamount>
+  </action>
+  <action>
+    <name stringid="113171">AreaGatherHerdable</name>
+    <modifyamount>16.0</modifyamount>
+  </action>
+</tacticsmods>

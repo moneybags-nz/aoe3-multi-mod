@@ -1,0 +1,2591 @@
+<protomods>
+  <Unit name="Bank" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="Blockhouse" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="BloodFactory" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="Canoe" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="Capitol" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="Caravel" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="Church" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="CommunityPlaza" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="Coureur" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="CoureurCree" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="Cow" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+    <initialresource resourcetype="Food">250.0000</initialresource>
+    <carrycapacity resourcetype="Food">2500.0000</carrycapacity>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="deAbun" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deAfricanCatamaran" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deAfricanVillagerNugget" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deArchitect" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deAthosMonastery" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="deBasilica" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="deBattleCanoe" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deBuilderAfrican" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deBuilderHausa" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deBuilderKingdom" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deCannonBoat" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deCathedral" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="deChasqui" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deChinchaRaft" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deChurchDanish" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="deChurchPolish" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="deCommandery" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="deCrateofFish" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="deCustomsHouse" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="deDepot" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="deEagleScout" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="DEExplorerSheep" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deFauxMine" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="deField" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="deFishingBoatAfrican" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="DEFlatBoatNoCondition" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deFolwark" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="deFolwarkDefensive" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="deFolwarkFarm" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+    <gatherratemultiplier>2.4000</gatherratemultiplier>
+  </Unit>
+  <Unit name="deFolwarkLivestock" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="deFolwarkSich" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="deGalleass" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deGeneral" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deGeneral2" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deGrandMaster" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deGriot" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deGuardianNavalWhaler" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deGunboat" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deHacienda" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="deHanoverFactory" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="deHouseAfrican" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="deHouseAfricanTreasureReward" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="deHouseDanish" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="deHouseInca" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="deHousePlymouthTreasureReward" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="deIncaDog" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deIncaStronghold" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="deIncaWarChief" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deIndependenceNativeStronghold" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="deKallanka" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="deLavraMonastery" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="deLombard" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="deMalteseFireship" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deMalteseGun" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="deManor" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="deMayaCastle" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="deMercBattleship" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deMercDhow" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deMercXebec" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deMiner" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deMineSaltBuildable" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+    <initialresource resourcetype="Gold">50000.0000</initialresource>
+    <gatherratemultiplier>1.4000</gatherratemultiplier>
+  </Unit>
+  <Unit name="deMineSaltBuildableEuropean" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+    <initialresource resourcetype="Gold">50000.0000</initialresource>
+    <gatherratemultiplier>1.4000</gatherratemultiplier>
+  </Unit>
+  <Unit name="deMountainMonastery" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="deNatAkanArcher" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatAkanMusketeer" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatAkanWarchief" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatBagpiper" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatBerberSultan" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatBolasRider" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatBoyar" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatBrunswicker" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatCamelRider" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatChevauleger" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatClansman" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatCompanion" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatDrummer" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatEvzone" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatHolcanJavelineer" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatHusky" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatInuitHunter" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatInuitQamutik" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatLineInfantry" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatLipkaTatar" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatLowlanderInfantry" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatLowlanderRider" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatMercApacheCavalry" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatMercBagpiper" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatMercBolasRider" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatMercBoyar" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatMercBrunswicker" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatMercChevauleger" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatMercClansman" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatMercCompanion" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatMercDrummer" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatMercEvzone" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatMercHolcanJavelineer" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatMercHusky" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatMercInuitHunter" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatMercInuitQamutik" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatMercJaguarWarrior" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatMercLenapeRifleman" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatMercLineInfantry" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatMercLipkaTatar" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatMercLowlanderInfantry" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatMercLowlanderRider" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatMercMapucheClubman" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatMercMountainTrooper" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatMercMountedInfantryRider" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatMercMurid" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatMercNavajoRifleman" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatMercNoaidi" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatMercNorthernMusketeer" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatMercQizilbash" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatMercRoyalArquebusier" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatMercRoyalDragoon" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatMercRoyalHunter" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatMercRoyalHuntsman" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatMercRoyalMusketeer" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatMercSaxonCuirassier" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatMercSharktoothBowman" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatMercShockRider" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatMercSomaliDarood" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatMercTatarArcher" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatMercTotenkopf" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatMercTrabant" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatMountainTrooper" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatMountedInfantryRider" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatMurid" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatNoaidi" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatNomad" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatNorthernMusketeer" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatQizilbash" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatRoyalArquebusier" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatRoyalDragoon" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatRoyalHunter" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatRoyalHuntsman" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatRoyalMusketeer" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatSamiReindeer" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+    <initialresource resourcetype="Food">1250.0000</initialresource>
+    <carrycapacity resourcetype="Food">1250.0000</carrycapacity>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="deNatSaxonCuirassier" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatShockRider" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatSomaliDarood" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatSomaliJavelineer" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatSPCLenapeRifleman" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatSPCLenapeVillager" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatSudaneseDervish" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatTatarArcher" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatTengriWolf" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatTotenkopf" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatTrabant" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatYorubaLegionary" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNatYorubaRider" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deNizam" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deOrderGalley" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deOutlawWhalingShip" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deOutpostAfrican" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="deOutpostAsianTreasure" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="dePadre" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="dePalace" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="dePetBoar" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="dePetBrownBear" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="dePetElephant" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="dePetHippo" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="dePetLeopard" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="dePetWarthog" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="dePriestess" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deQuakerGun" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deRedSeaWagon" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deRegent" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deRegentHorse" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deREVChern" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deREVHighMaster" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deREVMancoInca" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deREVNativeVillager" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deRevolutionaryScout" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deREVStarTrekWagon" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deSejm" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="deSettlerAfrican" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deShrineJapaneseTreasureReward" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="deSloop" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deSPCAfricaHut" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="deSPCCapturableChurchPropV" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="deSPCCapturableFactory" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="deSPCCityStateHouseProp" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="deSPCCommandPost" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="deSPCFrigate" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deSPCGreatBank" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="deSPCHMCovenanter" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deSPCHMCovenanterInfantry" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deSPCHMLord" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="DESPCHouseEthiopian" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="deSPCKassaHailu" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deSPCMarineOfficer" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deSPCMilitiaOfficer" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deSPCPapalEmbassy" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="deSPCPhiladelphia" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deSPCPrivateer" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deSPCRowboat" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deSPCTavernProp" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="deSPCViennaChurchProp" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="deSPCViennaHouseProp" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="deSPCVillageHouse" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="deSPCVillageHouseTreasure" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="deSPCWaterlooChurchProp" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="deSPCWaterlooHouseProp" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="deSPCWingedHussar" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deStateCapitol" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="deSteamer" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deTavern" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="deTorp" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="deTorpGeneric" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="deTower" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="deUniversity" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="deUnknownNatEagleWarrior" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deUnknownNatJaguarWarrior" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="deUnknownPilgrim" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="Envoy" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="euNuggetLombardReward" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ExplorerDog" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="Factory" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="FieldHospital" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="FishingBoat" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="Fluyt" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="FortFrontier" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="Frigate" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="Galleon" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="Galley" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="Goose" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+    <initialresource resourcetype="Food">250.0000</initialresource>
+    <carrycapacity resourcetype="Food">1500.0000</carrycapacity>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="House" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="HouseAztec" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="HouseEast" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="HouseMed" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="IGCCougarScene" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="IGCDeerUnit" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="IGCDEUncleFrankHorse" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="IGCFishingBoat" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="IGCKnifingScene" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="IGCTownCenter" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="IGCWolfAttack" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="IGCXPCrazyHorse" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="Imam" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="Longhouse" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="Manor" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="Missionary" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="Monitor" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="NatApacheCavalry" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="NatAxeRider" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="NatAxeRiderDogSoldier" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="NatBlackwoodArcher" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="NatBlowgunAmbusher" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="NatBlowgunWarrior" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="NatBolasWarrior" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="NatCheyenneRider" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="NatClubman" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="NatClubmanLoyal" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="NatEagleWarrior" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="NatHolcanSpearman" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="NatHorseArcher" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="NatHuaminca" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="NatHuronMantlet" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="NativeEmbassy" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="NativeScout" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="NatJaguarWarrior" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="NatKlamathRifleman" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="NatLightningWarrior" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="NatMantlet" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="NatMapucheClubman" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="NatMedicineMan" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="NatMercBlackwoodArcher" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="NatMercBlowgunWarrior" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="NatMercCheyenneRider" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="NatMercClubman" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="NatMercHolcanSpearman" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="NatMercHorseArcher" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="NatMercHuronMantlet" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="NatMercLightningWarrior" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="NatMercRifleman" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="NatMercTracker" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="NatNavajoRifleman" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="NatRifleman" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="NatSharktoothBowman" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="NatTomahawk" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="NatTracker" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="NoblesHut" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="Outpost" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="PetBear" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="PetCougar" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="PetCoyote" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="PetGrizzly" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="PetJaguar" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="PetPolarBear" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="PetWolf" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="Pig" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+    <initialresource resourcetype="Food">500.0000</initialresource>
+    <carrycapacity resourcetype="Food">1500.0000</carrycapacity>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="Pilgrim" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="Priest" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="Privateer" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="Saloon" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="Settler" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="SettlerNative" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="SettlerWagon" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="Sheep" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+    <initialresource resourcetype="Food">250.0000</initialresource>
+    <carrycapacity resourcetype="Food">1500.0000</carrycapacity>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="Shrine" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="SPCDEUncleFrankHorse" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="SPCFierceCougar" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="SPCFireship" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="SPCIncaOutpost" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="SPCXPCampfire" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="SPCXPChiefBraveWolf" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="SPCXPChiefTwoMoon" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="SPCXPCrazyHorse" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="SPCXPFlatBoat" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="SPCXPJeffWagonCoin" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="SPCXPJeffWagonFood" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="SPCXPJeffWagonWood" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="SPCXPMiningCamp" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="SPCXPMiningCampClone1" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="SPCXPVFHut" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="SPCXPVFSoldier" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="SPCXPWagonFood" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="Surgeon" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="Teepee" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="TESTFactory" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="Tipi" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="TownCenter" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="TradingPostTravois" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="WarDog" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="WarHut" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="xpAztecWarchief" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="xpBuilder" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="xpBuilderStart" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="xpBuilderWar" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="xpCoupRider" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="xpIronclad" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="xpIroquoisWarChief" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="xpLakotaWarchief" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="xpMedicineMan" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="xpMedicineManAztec" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="xpTlalocCanoe" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="xpWarCanoe" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="xpWarrior" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypAtakabune" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypBankAsian" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypCastle" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypCastleIndians" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypCastleJapanese" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypCastleRegicide" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypCatamaran" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypChurch" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypConsulate" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypDaimyoKiyomasa" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypDaimyoMasamune" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypDaimyoMototada" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypDaimyoRegicide" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypFireship" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypFishingBoatAsian" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypFishingBoatIndians" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypFuchuan" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypFune" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypGreatWhiteShark" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypHCChineseFarmer" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypHCChineseMan" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypHCChineseMonk" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypHCChineseNobleman" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypHCChineseNoblewoman" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypHCChineseStreetPerformer" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypHCChineseWoman" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypHCIndianGentleman" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypHCIndianGirl" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypHCIndianMan" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypHCIndianMonk" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypHCIndianSnakecharmer" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypHCIndianWoman" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypHCJapaneseGeisha" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypHCJapaneseGirl" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypHCJapaneseLady" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypHCJapaneseMonk" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypHCJapanesePeasant" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypHCJapanesePeasantFemale" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypHCJapaneseRonin" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypHCJapaneseSamurai" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypHCJapaneseStreetPerformer" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypHouseIndian" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypHowdahMansabdar" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypIGCEdwardsonDeathScene" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypIGCFlagScene" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypIGCMototadaDeath" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypIGCSamuraiFleeing" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypIGCSepoyScene" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypIGCShimaGeneralScene" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypJunk" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypMahoutMansabdar" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypMarathanCatamaran" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypMercFlailiphantMansabdar" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypMonastery" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypMonkChinese" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypMonkChinese2" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypMonkDisciple" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypMonkIndian" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypMonkIndian2" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypMonkJapanese" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypMonkJapanese2" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypNatChakram" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypNatConquistador" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypNatMercChakram" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypNatMercConquistador" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypNatMercGurkhaJemadar" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypNatMercRattanShield" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypNatMercSohei" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypNatMercTigerClaw" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypNatMercWarElephant" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypNatRattanShield" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypNatSohei" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypNatTigerClaw" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypNatWarElephant" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypOrca" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="YPOutpostAsian" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypPetKomodoDragon" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypPetLion" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypPetOrangutan" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="YPPetPanda" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="YPPetRhino" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypPetSnowMonkey" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypPetTibetanMacaque" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="YPPetTiger" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="YPPetWhiteTiger" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypRajputMansabdar" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypSacredField" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="ypSepoyMansabdar" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypSettlerAsian" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypSettlerIceCream" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypSettlerIndian" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypSettlerJapanese" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypShogunTokugawa" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypShrineJapanese" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="ypSiegeElephantMansabdar" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypSowarMansabdar" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypSPCAztecHouse" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypSPCBrahminHealer" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="YPSPCCoinWagon" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypSPCIshidaCastle" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypSPCJapaneseOutpost" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypSPCNoblesHut" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="YPSPCTreasureShip" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="YPSPCTreasureShipStage1" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="YPSPCTreasureShipStage2" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="YPSPCTreasureShipStage3" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypSPCWarHut" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypTekkousen" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypUrumiMansabdar" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypVillage" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypWarJunk" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypWarJunkSittingDucks" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypWCConfucianAcademy2" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypWCConfucianAcademy3" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypWCConfucianAcademy4" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypWCConfucianAcademy5" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypWCConfucianAcademyIndependence" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypWCPorcelainTower2" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypWCPorcelainTower3" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypWCPorcelainTower4" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypWCPorcelainTower5" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypWCPorcelainTowerIndependence" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypWCSummerPalace2" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypWCSummerPalace3" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypWCSummerPalace4" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypWCSummerPalace5" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypWCSummerPalaceIndependence" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypWCTempleOfHeaven2" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypWCTempleOfHeaven3" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypWCTempleOfHeaven4" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypWCTempleOfHeaven5" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypWCTempleOfHeavenIndependence" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypWCWhitePagoda2" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypWCWhitePagoda3" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypWCWhitePagoda4" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypWCWhitePagoda5" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypWCWhitePagodaIndependence" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypWIAgraFort2" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypWIAgraFort3" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypWIAgraFort4" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypWIAgraFort5" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypWIAgraFortIndependence" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypWICharminarGate2" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypWICharminarGate3" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypWICharminarGate4" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypWICharminarGate5" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypWICharminarGateIndependence" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypWIKarniMata2" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypWIKarniMata3" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypWIKarniMata4" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypWIKarniMata5" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypWIKarniMataIndependence" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypWITajMahal2" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypWITajMahal3" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypWITajMahal4" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypWITajMahal5" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypWITajMahalIndependence" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypWITowerOfVictory2" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypWITowerOfVictory3" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypWITowerOfVictory4" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypWITowerOfVictory5" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypWITowerOfVictoryIndependence" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypWJGiantBuddha2" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypWJGiantBuddha3" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypWJGiantBuddha4" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypWJGiantBuddha5" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypWJGiantBuddhaIndependence" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypWJGoldenPavillion2" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypWJGoldenPavillion3" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypWJGoldenPavillion4" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypWJGoldenPavillion5" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypWJGoldenPavillionIndependence" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypWJShogunate2" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypWJShogunate3" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypWJShogunate4" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypWJShogunate5" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypWJShogunateIndependence" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypWJToriiGates2" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypWJToriiGates3" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypWJToriiGates4" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypWJToriiGates5" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypWJToriiGatesIndependence" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+  </Unit>
+  <Unit name="ypWJToshoguShrine2" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="ypWJToshoguShrine3" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="ypWJToshoguShrine4" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="ypWJToshoguShrine5" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="ypWJToshoguShrineIndependence" mergeMode="modify">
+    <buildlimit>99</buildlimit>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="ypWokouJunk" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="ypZamburakMansabdar" mergeMode="modify">
+    <buildlimit>200</buildlimit>
+  </Unit>
+  <Unit name="BerryBush" mergeMode="modify">
+    <initialresource resourcetype="Food">5000.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="BighornSheep" mergeMode="modify">
+    <initialresource resourcetype="Food">2000.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="Bison" mergeMode="modify">
+    <initialresource resourcetype="Food">2500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="Capybara" mergeMode="modify">
+    <initialresource resourcetype="Food">2000.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="Caribou" mergeMode="modify">
+    <initialresource resourcetype="Food">2000.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="deAutoSangaCattle" mergeMode="modify">
+    <initialresource resourcetype="Food">1500.0000</initialresource>
+    <carrycapacity resourcetype="Food">1500.0005</carrycapacity>
+    <gatherratemultiplier>3.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="deAutoZebuCattle" mergeMode="modify">
+    <initialresource resourcetype="Food">1500.0000</initialresource>
+    <carrycapacity resourcetype="Food">1500.0005</carrycapacity>
+    <gatherratemultiplier>3.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="deChonkyCattle" mergeMode="modify">
+    <initialresource resourcetype="Food">3000.0000</initialresource>
+    <carrycapacity resourcetype="Food">4500.0000</carrycapacity>
+    <gatherratemultiplier>5.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="deEggWoodCattle" mergeMode="modify">
+    <initialresource resourcetype="Wood">500.0000</initialresource>
+    <carrycapacity resourcetype="Wood">5920.0000</carrycapacity>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="Deer" mergeMode="modify">
+    <initialresource resourcetype="Food">2000.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="deFeralSheep" mergeMode="modify">
+    <initialresource resourcetype="Food">2000.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="deFishingGround" mergeMode="modify">
+    <initialresource resourcetype="Food">50000.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="deFishingHole" mergeMode="modify">
+    <initialresource resourcetype="Food">3000.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="deFishNilePerch" mergeMode="modify">
+    <initialresource resourcetype="Food">2500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="deGiraffe" mergeMode="modify">
+    <initialresource resourcetype="Food">3000.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="deMineCoalBuildable" mergeMode="modify">
+    <initialresource resourcetype="Gold">10000.0000</initialresource>
+    <gatherratemultiplier>4.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="deMineCopperBuildable" mergeMode="modify">
+    <initialresource resourcetype="Gold">10000.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="deMineGoldBuildable" mergeMode="modify">
+    <initialresource resourcetype="Gold">25000.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="deMineSilverBuildable" mergeMode="modify">
+    <initialresource resourcetype="Gold">10000.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="deOstrich" mergeMode="modify">
+    <initialresource resourcetype="Food">2000.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="deREVMineDiamondBuildable" mergeMode="modify">
+    <initialresource resourcetype="Gold">500000.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="deSangaCattle" mergeMode="modify">
+    <initialresource resourcetype="Food">500.0000</initialresource>
+    <carrycapacity resourcetype="Food">2500.0000</carrycapacity>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="deShipRuins" mergeMode="modify">
+    <initialresource resourcetype="Gold">12500.0000</initialresource>
+    <gatherratemultiplier>3.3334</gatherratemultiplier>
+  </Unit>
+  <Unit name="deTorpBush" mergeMode="modify">
+    <initialresource resourcetype="Food">1000.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="deTorpBush2" mergeMode="modify">
+    <initialresource resourcetype="Food">1000.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="deTorpBush3" mergeMode="modify">
+    <initialresource resourcetype="Food">5000.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="deTreeAcacia" mergeMode="modify">
+    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="deTreeBaobab" mergeMode="modify">
+    <initialresource resourcetype="Wood">3000.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="deTreeCypress" mergeMode="modify">
+    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="deTreeDoumPalm" mergeMode="modify">
+    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="deTreeFanPalm" mergeMode="modify">
+    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="deTreeFig" mergeMode="modify">
+    <initialresource resourcetype="Wood">3000.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="deTreeMangrove" mergeMode="modify">
+    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="deTreeNileBank" mergeMode="modify">
+    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="deTreePoplar" mergeMode="modify">
+    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="deTreeSaharanCypress" mergeMode="modify">
+    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="deTreeSenegaliaLaeta" mergeMode="modify">
+    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="deUnknownGoldCattle" mergeMode="modify">
+    <initialresource resourcetype="Gold">500.0000</initialresource>
+    <carrycapacity resourcetype="Gold">2500.0000</carrycapacity>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="deUnknownWoodCattle" mergeMode="modify">
+    <initialresource resourcetype="Wood">500.0000</initialresource>
+    <carrycapacity resourcetype="Wood">2500.0000</carrycapacity>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="deZebra" mergeMode="modify">
+    <initialresource resourcetype="Food">2500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="deZebuCattle" mergeMode="modify">
+    <initialresource resourcetype="Food">500.0000</initialresource>
+    <carrycapacity resourcetype="Food">2500.0000</carrycapacity>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="Elk" mergeMode="modify">
+    <initialresource resourcetype="Food">2500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="FishBass" mergeMode="modify">
+    <initialresource resourcetype="Food">2500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="FishCod" mergeMode="modify">
+    <initialresource resourcetype="Food">2500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="FishMahi" mergeMode="modify">
+    <initialresource resourcetype="Food">2500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="FishMoonBass" mergeMode="modify">
+    <initialresource resourcetype="Food">2500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="FishSalmon" mergeMode="modify">
+    <initialresource resourcetype="Food">2500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="FishSardine" mergeMode="modify">
+    <initialresource resourcetype="Food">2500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="FishTarpon" mergeMode="modify">
+    <initialresource resourcetype="Food">2500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="Gazelle" mergeMode="modify">
+    <initialresource resourcetype="Food">2000.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="Guanaco" mergeMode="modify">
+    <initialresource resourcetype="Food">2000.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="Llama" mergeMode="modify">
+    <initialresource resourcetype="Food">250.0000</initialresource>
+    <carrycapacity resourcetype="Food">2000.0000</carrycapacity>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="Mine" mergeMode="modify">
+    <initialresource resourcetype="Gold">10000.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="MineCopper" mergeMode="modify">
+    <initialresource resourcetype="Gold">10000.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="MineGold" mergeMode="modify">
+    <initialresource resourcetype="Gold">25000.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="MineSalt" mergeMode="modify">
+    <initialresource resourcetype="Gold">50000.0000</initialresource>
+    <gatherratemultiplier>1.4000</gatherratemultiplier>
+  </Unit>
+  <Unit name="MineTin" mergeMode="modify">
+    <initialresource resourcetype="Gold">7500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="Moose" mergeMode="modify">
+    <initialresource resourcetype="Food">2500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="MuskOx" mergeMode="modify">
+    <initialresource resourcetype="Food">2500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="Pronghorn" mergeMode="modify">
+    <initialresource resourcetype="Food">2000.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="Reindeer" mergeMode="modify">
+    <initialresource resourcetype="Food">2000.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="Rhea" mergeMode="modify">
+    <initialresource resourcetype="Food">2000.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="Seal" mergeMode="modify">
+    <initialresource resourcetype="Food">2000.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="SPCMine" mergeMode="modify">
+    <initialresource resourcetype="Gold">25000.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="SPCSpanishShipRuins" mergeMode="modify">
+    <initialresource resourcetype="Gold">12500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="Tapir" mergeMode="modify">
+    <initialresource resourcetype="Food">2500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="TreeAfrica" mergeMode="modify">
+    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="TreeAmazon" mergeMode="modify">
+    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="TreeAndes" mergeMode="modify">
+    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="TreeAraucania" mergeMode="modify">
+    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="TreeBayou" mergeMode="modify">
+    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="TreeBayouMarsh" mergeMode="modify">
+    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="TreeBayouMarshSkirmish" mergeMode="modify">
+    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="TreeCaribbean" mergeMode="modify">
+    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="TreeCarolinaGrass" mergeMode="modify">
+    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="TreeCarolinaMarsh" mergeMode="modify">
+    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="TreeChristmas" mergeMode="modify">
+    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="TreeGreatLakes" mergeMode="modify">
+    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="TreeGreatLakesSnow" mergeMode="modify">
+    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="TreeGreatPlains" mergeMode="modify">
+    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="TreeJuniper" mergeMode="modify">
+    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="TreeKapok" mergeMode="modify">
+    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="TreeMadrone" mergeMode="modify">
+    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="TreeNewEngland" mergeMode="modify">
+    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="TreeNewEnglandSnow" mergeMode="modify">
+    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="TreeNorthwestTerritory" mergeMode="modify">
+    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="TreePaintedDesert" mergeMode="modify">
+    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="TreePampas" mergeMode="modify">
+    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="TreePatagoniaDirt" mergeMode="modify">
+    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="TreePatagoniaShoreline" mergeMode="modify">
+    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="TreePatagoniaSnow" mergeMode="modify">
+    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="TreePinonPine" mergeMode="modify">
+    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="TreePolyepis" mergeMode="modify">
+    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="TreePonderosaPine" mergeMode="modify">
+    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="TreePuya" mergeMode="modify">
+    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="TreeRedwood" mergeMode="modify">
+    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="TreeRedwoodChonky" mergeMode="modify">
+    <initialresource resourcetype="Wood">3000.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="TreeRockies" mergeMode="modify">
+    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="TreeRockiesSnow" mergeMode="modify">
+    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="TreeSaguenay" mergeMode="modify">
+    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="TreeSonora" mergeMode="modify">
+    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="TreeTexas" mergeMode="modify">
+    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="TreeTexasDirt" mergeMode="modify">
+    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="TreeYucatan" mergeMode="modify">
+    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="TreeYukon" mergeMode="modify">
+    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="TreeYukonSnow" mergeMode="modify">
+    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="Turkey" mergeMode="modify">
+    <initialresource resourcetype="Food">2000.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="Walrus" mergeMode="modify">
+    <initialresource resourcetype="Food">2500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="ypBerryBuilding" mergeMode="modify">
+    <initialresource resourcetype="Food">25000.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="ypFishCarp" mergeMode="modify">
+    <initialresource resourcetype="Food">2500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="ypFishCatfish" mergeMode="modify">
+    <initialresource resourcetype="Food">2500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="ypFishMolaMola" mergeMode="modify">
+    <initialresource resourcetype="Food">2500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="ypFishTuna" mergeMode="modify">
+    <initialresource resourcetype="Food">2500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="ypGiantSalamander" mergeMode="modify">
+    <initialresource resourcetype="Food">2500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="ypGoat" mergeMode="modify">
+    <initialresource resourcetype="Food">250.0000</initialresource>
+    <carrycapacity resourcetype="Food">1500.0000</carrycapacity>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="ypGoatFat" mergeMode="modify">
+    <initialresource resourcetype="Food">1500.0000</initialresource>
+    <carrycapacity resourcetype="Food">1500.0000</carrycapacity>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="ypGroveBuilding" mergeMode="modify">
+    <initialresource resourcetype="Wood">25000.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="ypIbex" mergeMode="modify">
+    <initialresource resourcetype="Food">2000.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="ypIGCBird" mergeMode="modify">
+    <initialresource resourcetype="Food">2000.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="ypMarcoPoloSheep" mergeMode="modify">
+    <initialresource resourcetype="Food">2000.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="ypMuskDeer" mergeMode="modify">
+    <initialresource resourcetype="Food">2000.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="ypNilgai" mergeMode="modify">
+    <initialresource resourcetype="Food">2000.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="ypSacredCow" mergeMode="modify">
+    <initialresource resourcetype="Food">250.0000</initialresource>
+    <carrycapacity resourcetype="Food">2500.0000</carrycapacity>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="ypSaiga" mergeMode="modify">
+    <initialresource resourcetype="Food">2000.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="ypSerow" mergeMode="modify">
+    <initialresource resourcetype="Food">2000.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="ypSPCRockCrate" mergeMode="modify">
+    <initialresource resourcetype="Gold">250.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="ypSquid" mergeMode="modify">
+    <initialresource resourcetype="Food">2500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="ypTreeAshoka" mergeMode="modify">
+    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="ypTreeBamboo" mergeMode="modify">
+    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="ypTreeBorneo" mergeMode="modify">
+    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="ypTreeBorneoCanopy" mergeMode="modify">
+    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="ypTreeBorneoPalm" mergeMode="modify">
+    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="ypTreeCeylon" mergeMode="modify">
+    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="ypTreeCoastalJapan" mergeMode="modify">
+    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="ypTreeDeccan" mergeMode="modify">
+    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="ypTreeEucalyptus" mergeMode="modify">
+    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="ypTreeGinkgo" mergeMode="modify">
+    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="ypTreeHemlock" mergeMode="modify">
+    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="ypTreeHimalayas" mergeMode="modify">
+    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="ypTreeJapaneseMaple" mergeMode="modify">
+    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="ypTreeJapaneseMapleWinter" mergeMode="modify">
+    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="ypTreeJapanesePine" mergeMode="modify">
+    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="ypTreeJapanesePineWinter" mergeMode="modify">
+    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="ypTreeMongolia" mergeMode="modify">
+    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="ypTreeMongolianFir" mergeMode="modify">
+    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="ypTreeSaxaul" mergeMode="modify">
+    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="ypTreeSpruce" mergeMode="modify">
+    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="ypTreeYellowRiver" mergeMode="modify">
+    <initialresource resourcetype="Wood">1500.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="ypWaterBuffalo" mergeMode="modify">
+    <initialresource resourcetype="Food">250.0000</initialresource>
+    <carrycapacity resourcetype="Food">2500.0000</carrycapacity>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="ypWildElephant" mergeMode="modify">
+    <initialresource resourcetype="Food">5000.0000</initialresource>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="ypYak" mergeMode="modify">
+    <initialresource resourcetype="Food">250.0000</initialresource>
+    <carrycapacity resourcetype="Food">2000.0000</carrycapacity>
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="Beluga" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="CrateofCoin" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="CrateofCoinLarge" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="CrateofCoinLarge400" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="CrateofFood" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="CrateofFoodLarge" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="CrateofSquash" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="CrateofSquashLarge" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="CrateofTurkey" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="CrateofTurkeyLarge" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="CrateofWheatBundle" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="CrateofWheatBundleLarge" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="CrateofWood" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="CrateofWoodLarge" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="CrateofXP" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+    <initialresource resourcetype="XP">170.0000</initialresource>
+  </Unit>
+  <Unit name="deCrateMayaCrops" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="deCrateofCoin" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+    <initialresource resourcetype="Gold">170.0000</initialresource>
+  </Unit>
+  <Unit name="deCrateofCoin50" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="deCrateofCoinAfrican" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+    <initialresource resourcetype="Gold">170.0000</initialresource>
+  </Unit>
+  <Unit name="deCrateofCoinAfrican1" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+    <initialresource resourcetype="Gold">170.0000</initialresource>
+  </Unit>
+  <Unit name="deCrateofCoinAmerican" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+    <initialresource resourcetype="Gold">170.0000</initialresource>
+  </Unit>
+  <Unit name="deCrateofCoinEuropean" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+    <initialresource resourcetype="Gold">170.0000</initialresource>
+  </Unit>
+  <Unit name="deCrateofCoinImam" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="deCrateofCoinMaghreb" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+    <initialresource resourcetype="Gold">170.0000</initialresource>
+  </Unit>
+  <Unit name="deCrateofCoinRiver" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+    <initialresource resourcetype="Gold">170.0000</initialresource>
+  </Unit>
+  <Unit name="deCrateofCoinWater" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+    <initialresource resourcetype="Gold">170.0000</initialresource>
+  </Unit>
+  <Unit name="deCrateofFood" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+    <initialresource resourcetype="Food">170.0000</initialresource>
+  </Unit>
+  <Unit name="deCrateofFood50" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="deCrateofFoodAfrican" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+    <initialresource resourcetype="Food">170.0000</initialresource>
+  </Unit>
+  <Unit name="deCrateofFoodAfrican1" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+    <initialresource resourcetype="Food">170.0000</initialresource>
+  </Unit>
+  <Unit name="deCrateofFoodAmerican" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+    <initialresource resourcetype="Food">170.0000</initialresource>
+  </Unit>
+  <Unit name="deCrateofFoodEuropean" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+    <initialresource resourcetype="Food">170.0000</initialresource>
+  </Unit>
+  <Unit name="deCrateofFoodLarge400" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="deCrateofFoodLarge600" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="deCrateofFoodMaghreb" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+    <initialresource resourcetype="Food">170.0000</initialresource>
+  </Unit>
+  <Unit name="deCrateofFoodRiver" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+    <initialresource resourcetype="Food">170.0000</initialresource>
+  </Unit>
+  <Unit name="deCrateofFoodWater" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+    <initialresource resourcetype="Food">170.0000</initialresource>
+  </Unit>
+  <Unit name="deCrateofInfluence" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="deCrateofInfluence200" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="deCrateofInfluenceLarge" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="deCrateofInfluenceLarge400" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="deCrateofInfluenceSokoto" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="deCrateofWood" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+    <initialresource resourcetype="Wood">170.0000</initialresource>
+  </Unit>
+  <Unit name="deCrateofWood50" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="deCrateofWoodAfrican" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+    <initialresource resourcetype="Wood">170.0000</initialresource>
+  </Unit>
+  <Unit name="deCrateofWoodAfrican1" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+    <initialresource resourcetype="Wood">170.0000</initialresource>
+  </Unit>
+  <Unit name="deCrateofWoodAmerican" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+    <initialresource resourcetype="Wood">170.0000</initialresource>
+  </Unit>
+  <Unit name="deCrateofWoodEuropean" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+    <initialresource resourcetype="Wood">170.0000</initialresource>
+  </Unit>
+  <Unit name="deCrateofWoodLarge400" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="deCrateofWoodMaghreb" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+    <initialresource resourcetype="Wood">170.0000</initialresource>
+  </Unit>
+  <Unit name="deCrateofWoodRiver" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+    <initialresource resourcetype="Wood">170.0000</initialresource>
+  </Unit>
+  <Unit name="deCrateofWoodWater" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+    <initialresource resourcetype="Wood">170.0000</initialresource>
+  </Unit>
+  <Unit name="deCrateofXP" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="deCrateofXPLarge" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="deCrateofXPLarge400" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="deCrateSpanishGold" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="deDanishCrateofCoin" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="deDanishCrateofFood" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="deDanishCrateofWood" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="deFishTrap" mergeMode="modify">
+    <gatherratemultiplier>1.2000</gatherratemultiplier>
+  </Unit>
+  <Unit name="deFolwarkFoodCrate" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="deFurTrade" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="deSPCFarmAfrican" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="deTradeCrateAll" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+    <initialresource resourcetype="Food">56.6666</initialresource>
+    <initialresource resourcetype="Wood">56.6666</initialresource>
+    <initialresource resourcetype="Gold">56.6666</initialresource>
+  </Unit>
+  <Unit name="deTradeCrateofExport" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+    <initialresource resourcetype="Trade">170.0000</initialresource>
+  </Unit>
+  <Unit name="deTradeCrateofExportCapture" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+    <initialresource resourcetype="Trade">170.0000</initialresource>
+  </Unit>
+  <Unit name="deTradeCrateofInfluence" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+    <initialresource resourcetype="Influence">170.0000</initialresource>
+  </Unit>
+  <Unit name="deTradeCrateofInfluenceCapture" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+    <initialresource resourcetype="Influence">170.0000</initialresource>
+  </Unit>
+  <Unit name="Farm" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="GiftCoin" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="GiftFood" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="GiftWood" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="HumpbackWhale" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="Mill" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="MinkeWhale" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="Plantation" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="TradeCrateofCoin" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+    <initialresource resourcetype="Gold">170.0000</initialresource>
+  </Unit>
+  <Unit name="TradeCrateofFood" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+    <initialresource resourcetype="Food">170.0000</initialresource>
+  </Unit>
+  <Unit name="TradeCrateofWood" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+    <initialresource resourcetype="Wood">170.0000</initialresource>
+  </Unit>
+  <Unit name="TradeCrateofXP" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="ypCrateofCoin" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="ypCrateofCoin1" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+    <initialresource resourcetype="Gold">170.0000</initialresource>
+  </Unit>
+  <Unit name="ypCrateofFood" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="ypCrateofFood1" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+    <initialresource resourcetype="Food">170.0000</initialresource>
+  </Unit>
+  <Unit name="ypCrateofWood" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="ypCrateofWood1" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+    <initialresource resourcetype="Wood">170.0000</initialresource>
+  </Unit>
+  <Unit name="ypRicePaddy" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="ypSPCAztecFarm" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+  <Unit name="ypTradeCrateofCoin" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+    <initialresource resourcetype="Gold">170.0000</initialresource>
+  </Unit>
+  <Unit name="ypTradeCrateofFood" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+    <initialresource resourcetype="Food">170.0000</initialresource>
+  </Unit>
+  <Unit name="ypTradeCrateofWood" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+    <initialresource resourcetype="Wood">170.0000</initialresource>
+  </Unit>
+  <Unit name="deGranary" mergeMode="modify">
+    <gatherratemultiplier>2.0000</gatherratemultiplier>
+  </Unit>
+</protomods>

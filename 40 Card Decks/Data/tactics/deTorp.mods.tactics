@@ -1,0 +1,62 @@
+<tacticsmods>
+  <action>
+    <name stringid="91720">AreaGatherMine</name>
+    <modifyamount>0.54</modifyamount>
+  </action>
+  <action>
+    <name stringid="91720">AreaGatherMine2</name>
+    <modifyamount>1.08</modifyamount>
+  </action>
+  <action>
+    <name stringid="91720">AreaGatherTree</name>
+    <modifyamount>0.10</modifyamount>
+  </action>
+  <action>
+    <name stringid="91720">AreaGatherTree2</name>
+    <modifyamount>0.10</modifyamount>
+  </action>
+  <action>
+    <name stringid="113171">AreaGatherHerdable</name>
+    <modifyamount>2.0</modifyamount>
+  </action>
+  <action>
+    <name stringid="91720">AreaGatherHuntable</name>
+    <modifyamount>0.84</modifyamount>
+  </action>
+  <action>
+    <name stringid="91720">AreaGatherBerryBush</name>
+    <modifyamount>0.6</modifyamount>
+  </action>
+  <action>
+    <name stringid="91720">AreaGatherBerryBush2</name>
+    <modifyamount>0.6</modifyamount>
+  </action>
+  <action>
+    <name stringid="91720">AreaGatherBlueBerryBush</name>
+    <modifyamount>1.00</modifyamount>
+  </action>
+  <action>
+    <name stringid="91720">AreaGatherBerryBuilding</name>
+    <modifyamount>0.670</modifyamount>
+  </action>
+  <action>
+    <name stringid="91720">AreaGatherGroveBuilding</name>
+    <modifyamount>0.10</modifyamount>
+  </action>
+  <action>
+    <name stringid="91721">AreaGatherFoodCrate</name>
+    <modifyamount>8.0</modifyamount>
+  </action>
+  <action>
+    <name stringid="91721">AreaGatherWoodCrate</name>
+    <modifyamount>8.0</modifyamount>
+  </action>
+  <action>
+    <name stringid="91721">AreaGatherCoinCrate</name>
+    <modifyamount>8.0</modifyamount>
+  </action>
+  <action>
+    <name stringid="91721">AreaGatherInfiniteCrate</name>
+    <modifyamount>8.0</modifyamount>
+  </action>
+</tacticsmods>

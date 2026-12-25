@@ -1,0 +1,4465 @@
+<techtreemods>
+  <tech name="Age0French">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="80.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Settler</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Settler</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="500.00" subtype="PopulationCap" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="2.00" subtype="AutoGatherBonus" relativity="Assign">
+        <target type="Player" />
+      </effect>
+    </effects>
+  </tech>
+  <tech name="Age0Russian">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="10.00" subtype="PopulationCapExtra" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="500.00" subtype="PopulationCap" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="2.00" subtype="AutoGatherBonus" relativity="Assign">
+        <target type="Player" />
+      </effect>
+    </effects>
+  </tech>
+  <tech name="Age0Dutch">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="50.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Settler</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Settler</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="500.00" subtype="PopulationCap" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="2.00" subtype="AutoGatherBonus" relativity="Assign">
+        <target type="Player" />
+      </effect>
+    </effects>
+  </tech>
+  <tech name="Age0German">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Factory</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deNatMercSaxonCuirassier</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Factory</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="500.00" subtype="PopulationCap" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="2.00" subtype="AutoGatherBonus" relativity="Assign">
+        <target type="Player" />
+      </effect>
+    </effects>
+  </tech>
+  <tech name="Age0Ottoman">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="-74.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Settler</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="500.00" subtype="PopulationCap" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="2.00" subtype="AutoGatherBonus" relativity="Assign">
+        <target type="Player" />
+      </effect>
+    </effects>
+  </tech>
+  <tech name="Age0Spanish">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">deHacienda</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">deHacienda</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="500.00" subtype="PopulationCap" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="2.00" subtype="AutoGatherBonus" relativity="Assign">
+        <target type="Player" />
+      </effect>
+    </effects>
+  </tech>
+  <tech name="Age0XPSioux">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="200.00" subtype="PopulationCap" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="500.00" subtype="PopulationCap" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="2.00" subtype="AutoGatherBonus" relativity="Assign">
+        <target type="Player" />
+      </effect>
+    </effects>
+  </tech>
+  <tech name="YPAge0ChineseClone6">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="20.00" subtype="PopulationCapExtra" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+    </effects>
+  </tech>
+  <tech name="YPAge0ChineseSpecialTechs">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="20.00" subtype="PopulationCapExtra" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Blockhouse</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Blockhouse</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="ChurchCoffeeTrade">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Bank</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCUnlockFort">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="ColonializeDutch">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Envoy</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="IndustrializeDutch">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="5.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Envoy</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="ColonializePortuguese">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="IndustrializePortuguese">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="ImperializeDutch">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="5.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Envoy</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="ChurchTopkapi">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="25.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Settler</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="0.00" subtype="BuildLimit" relativity="Absolute" hidetooltip="">
+        <target type="ProtoUnit">Settler</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="ImpExcessiveTaxation">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Bank</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCDutchEastIndiaCompany">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="5.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Settler</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="FortressizeSpanish">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="FortressizeBritish">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">CoveredWagon</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="FortressizeDutch">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">CoveredWagon</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="3.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Envoy</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="FortressizeFrench">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">CoveredWagon</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="FortressizeGerman">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="FortressizeOttoman">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="FortressizePortuguese">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="FortressizeRussian">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="FortressizeSPCAct1">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">CoveredWagon</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="FortressizeSPCAct2">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">CoveredWagon</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="FortressizeSPCAct3">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">CoveredWagon</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCExtensiveFortifications">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="6.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Blockhouse</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="6.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Outpost</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="6.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">WarHut</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="4.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">ypCastle</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="SPCExtraTCAge2">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="0.00" subtype="BuildLimit" relativity="Absolute" hidetooltip="">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCShipCoveredWagons">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCShipCoveredWagons2">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCBanks1">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Bank</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="5.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Settler</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCBanks2">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Bank</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="5.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Settler</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCConestogaWagonsTeam">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCShipCoveredWagonsGerman">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCUnlockFortGerman">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCNativeChampionsDutchTeam">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.20" subtype="BuildLimit" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractNativeWarrior</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCDonatarios">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCUnlockFortVauban">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="ChurchGalataTowerDistrict">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="20.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Settler</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="0.00" subtype="BuildLimit" relativity="Absolute" hidetooltip="">
+        <target type="ProtoUnit">Settler</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="ChurchTanzimat">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="29.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Settler</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="0.00" subtype="BuildLimit" relativity="Absolute" hidetooltip="">
+        <target type="ProtoUnit">Settler</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="FortressizeXPIroquois">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="FortressizeXPAztec">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="FortressizeXPSioux">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCXPExtensiveFortifications2">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="6.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">WarHut</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="FortressizeXPSPC">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCXPExtensiveFortificationsAztec">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="BasePercent">
+        <target type="ProtoUnit">WarHut</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="BasePercent">
+        <target type="ProtoUnit">NoblesHut</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCREVShipFortWagon">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="NatXPHuronSunCeremony">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="3.00" subtype="BuildLimit" relativity="BasePercent">
+        <target type="ProtoUnit">NatHuronMantlet</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="0.00" subtype="BuildLimit" relativity="Absolute" hidetooltip="">
+        <target type="ProtoUnit">NatHuronMantlet</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="XPRevolutionLouverture">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="10.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="XPRevolutionWashington">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="10.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="XPRevolutionHidalgo">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="10.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="XPRevolutionBonifacio">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="10.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="XPRevolutionBolivar">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="10.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="XPRevolutionSanMartin">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="10.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="XPRevolutionSantander">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="10.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="XPRevolutionOHiggins">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="10.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="SPCXPSaratoga">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="3.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="SPCXPBozemanTrail">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCXPUnlockFort2">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCXPUnlockFort2German">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCXPBloodBrothers">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="5.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">NativeEmbassy</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCXPMarauders">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.30" subtype="BuildLimit" relativity="BasePercent">
+        <target type="ProtoUnit">xpCoupRider</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCXPAdvancedScouts">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="20.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">NativeScout</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="YPHCShipCoveredWagonsAsian">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="YPHCShipVillageWagon1">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">ypVillage</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="YPHCShipVillageWagon2">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">ypVillage</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="YPNatSufiSharia">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="10.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Settler</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="10.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">SettlerNative</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="10.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">ypSettlerAsian</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="10.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">ypSettlerIndian</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="10.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">ypSettlerJapanese</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="10.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deSettlerAfrican</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="8.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Coureur</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="ypFortressizeChinese">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="ypFortressizeIndians">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="ypFortressizeJapanese">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="YPHCShipCoveredWagonsChina">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="YPHCExtensiveFortifications">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="BasePercent">
+        <target type="ProtoUnit">ypCastle</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Blockhouse</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="YPHCShipCoveredWagonsIndians">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="YPHCShipCoveredWagons2Indians">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="YPHCExtensiveFortifications2">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="4.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">ypCastle</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="YPHCDojoRenpeikan">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">ypDojo</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">ypDojo</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="ypWhitePagodaMonkBonus">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="5.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">ypMonkDisciple</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="ypConsulateOttomansInfantrySpeed">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="4.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">ypSettlerIndian</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="YPHCExtensiveFortificationsIndians">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="BasePercent">
+        <target type="ProtoUnit">ypCastle</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="YPHCDojoGenbukan">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">ypDojo</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">ypDojo</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="YPHCNativeIncorporation">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.20" subtype="BuildLimit" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractNativeWarrior</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="YPHCNativeIncorporationIndians">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.20" subtype="BuildLimit" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractNativeWarrior</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="YPHCShipCoveredWagonsJapan">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="ypHCExtensiveFortificationsJapan">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="BasePercent">
+        <target type="ProtoUnit">ypCastle</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEAge0Inca">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="10.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Plantation</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">SettlerNative</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Plantation</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">SettlerNative</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="500.00" subtype="PopulationCap" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="2.00" subtype="AutoGatherBonus" relativity="Assign">
+        <target type="Player" />
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEColonializeInca">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deChasqui</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEFortressizeInca">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deChasqui</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEIndustrializeInca">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deIncaStronghold</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deChasqui</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEImperializeInca">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deIncaStronghold</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deChasqui</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCMachuPicchu">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deIncaStronghold</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="deBigDockTotora">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="4.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deChinchaRaft</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCHuankaSupport">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCAymaraSupport">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="15.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deChasqui</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCCensus">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deKallanka</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEAge0TatarsSPC">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="-1.00" subtype="BuildLimit" relativity="Override">
+        <target type="ProtoUnit">deNatMercTatarArcher</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Override">
+        <target type="ProtoUnit">deNatMercTatarArcher</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DENewOrleansTCBlackPower">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">SPCXPBlackPowderWagon</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">SPCXPBlackPowderWagon</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEAge0Swedish">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="90.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Settler</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Settler</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="500.00" subtype="PopulationCap" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="2.00" subtype="AutoGatherBonus" relativity="Assign">
+        <target type="Player" />
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEFortressizeSwedish">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">CoveredWagon</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="deWhitePagodaMonkBonus3">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="5.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">ypMonkDisciple</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="deWhitePagodaMonkBonus4">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="5.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">ypMonkDisciple</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="deWhitePagodaMonkBonus5">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="5.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">ypMonkDisciple</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DERevolutionHaiti">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="4.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="5.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Privateer</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Settler</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Privateer</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Settler</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DERevolutionUSA">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DERevolutionBrazil">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deBasilica</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="4.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DERevolutionArgentina">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="10.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Cow</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DERevolutionChile">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="10.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Plantation</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="70.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Settler</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Plantation</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Settler</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DERevolutionSharedEffects">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="4.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">xpIronclad</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">xpIronclad</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DERevolutionCanadaFrench">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="50.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">PetGrizzly</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="4.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">xpIronclad</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">PetGrizzly</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">xpIronclad</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DERevolutionFinland">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Skirmisher</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="5.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deTavern</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="15.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Blockhouse</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Skirmisher</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Blockhouse</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DERevolutionHungaryOttoman">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Outpost</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DERevolutionRomania">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Outpost</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Blockhouse</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DERevolutionBarbaryStates">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="5.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Privateer</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Privateer</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DERevolutionCanadaBritish">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="50.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">PetGrizzly</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="4.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">xpIronclad</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">PetGrizzly</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">xpIronclad</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCREVCattleDelivery">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="8.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Cow</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCREVCowboys">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="10.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Cow</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCREVShipBlockhouses">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCREVWallachianArchers">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Outpost</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Blockhouse</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCREVShipHorseArtillery">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Outpost</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Blockhouse</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DERevolutionHungaryGerman">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Outpost</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DERevolutionHungaryRussian">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Blockhouse</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCREVHajduks">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Outpost</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Blockhouse</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCREVMagyarGrenadiers">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Outpost</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Blockhouse</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCREVMilitaryFrontier">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Outpost</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Blockhouse</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCREVCrabats">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Outpost</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Blockhouse</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCREVPandours">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Outpost</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Blockhouse</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCREVMagyarHussars">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Outpost</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Blockhouse</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCREVShipEuropeanFleet">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Outpost</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Blockhouse</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCREVShipFortWagonOutpost">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Outpost</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Blockhouse</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCREVCitizenshipOutpost">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Outpost</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Blockhouse</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCREVShipCoveredWagon1">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCREVGranaderos">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="10.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Cow</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCREVLlaneros">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="10.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Cow</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCREVCattleDeliveryColombia">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="8.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Cow</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCREVShipVaqueros">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="10.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Cow</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCREVCattleDeliveryMexico">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="8.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Cow</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCREVHuguenots">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="30.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Coureur</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Coureur</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCREVCattleDeliveryBrazil">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="8.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Cow</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCREVJaguncos">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="10.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Cow</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCREVMagyarHussarsAlt">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Outpost</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Blockhouse</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCREVRoshiorDragoons">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Outpost</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Blockhouse</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCREVCattleDeliveryArgentina">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="8.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Cow</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCKalmarCastle">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="FortressizeXPSPCLakota">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCREVNileFlood">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="4.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Settler</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCExtensiveFortificationsEuropean">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="BasePercent">
+        <target type="ProtoUnit">Outpost</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCExtensiveFortificationsRussian">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="BasePercent">
+        <target type="ProtoUnit">Blockhouse</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCExtensiveFortificationsWarchief">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="BasePercent">
+        <target type="ProtoUnit">WarHut</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCExtensiveFortificationsInca">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="BasePercent">
+        <target type="ProtoUnit">WarHut</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCXPWarHutTrainingIroquois">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.20" subtype="BuildLimit" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractNativeWarrior</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEAge0Americans">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="90.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Settler</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Factory</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">ypBankAsian</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="5.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">SettlerWagon</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Settler</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Factory</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">ypBankAsian</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">SettlerWagon</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="500.00" subtype="PopulationCap" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="2.00" subtype="AutoGatherBonus" relativity="Assign">
+        <target type="Player" />
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEFortressizeAmericans">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">CoveredWagon</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCImmigrantsGerman">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="5.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">SettlerWagon</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">SettlerWagon</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCImmigrantsRussian">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Blockhouse</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Blockhouse</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEPoliticianFederalCalifornia">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEPoliticianFederalTexas">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEPoliticianFederalFlorida">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCFedPhiladelphiaConvention">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Church</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCFedGeneralAssembly">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deStateCapitol</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCFedSapperCorps">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">xpIronclad</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCFedPutnamEngineering">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DERevolutionOttomanSettlerTrainPointsAndBuildLimitShadow">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Settler</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Settler</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCAdvancedSaloon">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Saloon</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCLouisianaPurchase">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCHulks">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">xpIronclad</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCKosciuszkoFortifications">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="YPNatSufiShariaShadow">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="30.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Coureur</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Coureur</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DETwoTownMode">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="0.00" subtype="BuildLimit" relativity="Absolute" hidetooltip="">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEColonializeEthiopian">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deMountainMonastery</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEFortressizeEthiopian">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deMountainMonastery</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEIndustrializeEthiopian">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deMountainMonastery</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEImperializeEthiopian">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deMountainMonastery</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEFortressizeHausa">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCFasilidesCastle">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">dePalace</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCExtensiveFortificationsEthiopian">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">dePalace</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="3.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deTower</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCShipCoveredWagonsAfrica">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCShipAbuns1">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deAbun</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCShipAbuns2">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="3.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deAbun</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCShipGriots1">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="4.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deGriot</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCShipGriots2">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="8.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deGriot</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEEmpireWars">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEEmpireWarsFortressizeBonus">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="-1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEMapExtraTCShadow">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="0.00" subtype="BuildLimit" relativity="Absolute" hidetooltip="">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DENatSomaliEngineers">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="4.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">AbstractOutpost</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="-1.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">deMalteseGun</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">deMalteseGun</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="afTreasureTCBL">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEAllegianceBritishUnlockShadow">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Frigate</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Arsenal</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Frigate</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Arsenal</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHausaBakwai">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="3.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="0.00" subtype="BuildLimit" relativity="Absolute" hidetooltip="">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEBanzaBakwai">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="3.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deUniversity</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEAllegiancePortugueseUnlockShadow">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Caravel</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Arsenal</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Caravel</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Arsenal</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEBookOfAxum">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="5.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deAbun</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEAllegianceIndianUnlockShadow">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">ypTradeMarketAsian</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">ypTradeMarketAsian</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCShipVillagersGriots">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="5.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deGriot</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCTimbuktu">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deUniversity</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCGidanSarkin">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">dePalace</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCPalaceAmina">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">dePalace</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCDodoCult">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="5.0" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deGriot</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCExtensiveFortificationsHausa">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">dePalace</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="3.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deTower</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEEmpireWarsFortressizePortugueseShadow">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="0.00" subtype="BuildLimit" relativity="Absolute" hidetooltip="">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEAge0Mexicans">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Factory</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="85.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Settler</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="3.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Market</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Factory</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Settler</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Market</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="500.00" subtype="PopulationCap" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="2.00" subtype="AutoGatherBonus" relativity="Assign">
+        <target type="Player" />
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEFortressizeMexicans">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">CoveredWagon</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DESPCNatCeremony">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="10.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deNatSPCLenapeRifleman</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="0.00" subtype="BuildLimit" relativity="Absolute" hidetooltip="">
+        <target type="ProtoUnit">deNatSPCLenapeRifleman</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEPoliticianFederalMXVeracruz">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEPoliticianFederalMXPuebla">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCFedMXTriasFortifications">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCFedMXOurLadyOfLight">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deCathedral</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCAltaCalifornia">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deHacienda</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCNuevoMexico">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCPresidios">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DERevolutionMXBajaCalifornia">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="6.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Saloon</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="5.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Privateer</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Privateer</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DERevolutionMXRioGrande">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="4.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">xpIronclad</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">xpIronclad</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DERevolutionMXMaya">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="5.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Privateer</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="-7.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deNatHolcanJavelineer</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Privateer</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DERevolutionMXCalifornia">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="60.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Cow</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Cow</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCChapultepecCastle">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEReturnMXBajaCalifornia">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="-6.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Saloon</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCREVMXShipCoveredWagons2">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCREVMXCaliforniaRobberBarons">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Factory</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCREVMXCaliforniaHaciendas">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deHacienda</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCREVMXShipFortWagon2">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCMissouriRiverExpeditions">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEIncreaseMayaLimit">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimitIncrement" relativity="Absolute">
+        <target type="ProtoUnit">deNatHolcanJavelineer</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="0.00" subtype="BuildLimitIncrement" relativity="Absolute" hidetooltip="">
+        <target type="ProtoUnit">deNatHolcanJavelineer</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCREVMXMayaMariaUicab">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">dePriestess</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">dePriestess</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEUnknownDojoWagonFix">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">ypDojo</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">ypDojo</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEUnknownLouisianaNugget">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEAge0Italians">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="3.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">deTavern</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">deTavern</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="500.00" subtype="PopulationCap" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="2.00" subtype="AutoGatherBonus" relativity="Assign">
+        <target type="Player" />
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEColonializeItalians">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deArchitect</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEFortressizeItalians">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deArchitect</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEIndustrializeItalians">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deArchitect</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEImperializeItalians">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deArchitect</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEFortressizeMaltese">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">CoveredWagon</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DESPCThirtyYeatsWarSetup">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="0.2025" subtype="BuildLimit" relativity="Percent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="0.2025" subtype="BuildLimit" relativity="Percent">
+        <target type="ProtoUnit">Bank</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="0.2025" subtype="BuildLimit" relativity="Percent">
+        <target type="ProtoUnit">AbstractHouse</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="0.2025" subtype="BuildLimit" relativity="Percent">
+        <target type="ProtoUnit">Herdable</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="0.2025" subtype="BuildLimit" relativity="Percent">
+        <target type="ProtoUnit">deHacienda</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="0.2025" subtype="BuildLimit" relativity="Percent">
+        <target type="ProtoUnit">xpMedicineManAztec</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="0.2025" subtype="BuildLimit" relativity="Percent">
+        <target type="ProtoUnit">dePriestess</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="0.50" subtype="AutoGatherBonus" relativity="Assign">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="1.00" subtype="AutoGatherBonus" relativity="Assign">
+        <target type="Player" />
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DESPCGreatNorthernWarSetup">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="30.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Settler</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="30.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">SettlerNative</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="30.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">ypSettlerJapanese</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="30.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">ypSettlerAsian</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="30.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">ypSettlerIndian</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="30.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">deSettlerAfrican</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="20.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">FishingBoat</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="20.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">deFishingBoatAfrican</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="20.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">ypFishingBoatAsian</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Settler</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">SettlerNative</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">ypSettlerJapanese</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">ypSettlerAsian</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">ypSettlerIndian</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">deSettlerAfrican</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">FishingBoat</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">deFishingBoatAfrican</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">ypFishingBoatAsian</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DESPCNapoleonicSetup">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="0.2025" subtype="BuildLimit" relativity="Percent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="0.2025" subtype="BuildLimit" relativity="Percent">
+        <target type="ProtoUnit">Bank</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="0.2025" subtype="BuildLimit" relativity="Percent">
+        <target type="ProtoUnit">AbstractHouse</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="0.2025" subtype="BuildLimit" relativity="Percent">
+        <target type="ProtoUnit">Herdable</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="0.20" subtype="AutoGatherBonus" relativity="Assign">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="0.40" subtype="AutoGatherBonus" relativity="Assign">
+        <target type="Player" />
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DESPCRussoTurkishWarSetup">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="20.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Settler</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="20.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">SettlerNative</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="20.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">ypSettlerJapanese</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="20.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">ypSettlerAsian</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="20.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">ypSettlerIndian</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="20.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">deSettlerAfrican</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="10.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">FishingBoat</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="10.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">deFishingBoatAfrican</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="10.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">ypFishingBoatAsian</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Settler</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">SettlerNative</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">ypSettlerJapanese</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">ypSettlerAsian</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">ypSettlerIndian</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">deSettlerAfrican</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">FishingBoat</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">deFishingBoatAfrican</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">ypFishingBoatAsian</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DESPCTurkishWarSetup">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="20.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deNatCompanion</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="0.30" subtype="BuildLimit" relativity="Percent">
+        <target type="ProtoUnit">Bank</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="0.30" subtype="BuildLimit" relativity="Percent">
+        <target type="ProtoUnit">Herdable</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="0.30" subtype="BuildLimit" relativity="Percent">
+        <target type="ProtoUnit">deHacienda</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="0.30" subtype="BuildLimit" relativity="Percent">
+        <target type="ProtoUnit">xpMedicineManAztec</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="0.30" subtype="BuildLimit" relativity="Percent">
+        <target type="ProtoUnit">dePriestess</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="30.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Settler</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="30.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">SettlerNative</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="30.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">ypSettlerJapanese</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="30.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">ypSettlerAsian</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="30.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">ypSettlerIndian</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="30.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">deSettlerAfrican</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">TradingPost</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Settler</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">SettlerNative</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">ypSettlerJapanese</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">ypSettlerAsian</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">ypSettlerIndian</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">deSettlerAfrican</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">TradingPost</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DESPCBankOfAntwerp">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Bank</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DESPCFrontlineAid">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">FieldHospital</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCUffizi">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deBasilica</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DESPCThirtyYearsWarsFewerVillagersCivSpecific">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="0.80" subtype="BuildLimit" relativity="Percent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="0.00" subtype="BuildLimit" relativity="Absolute" hidetooltip="">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DENatPhanarAegeanShipyards">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deMercBattleship</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DENatWettinKonigstein">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCBritishTongue">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deCommandery</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCSpanishTongue">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deCommandery</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCFrenchTongue">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deCommandery</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCGermanTongue">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="6.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">SettlerWagon</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deCommandery</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">SettlerWagon</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCPortugueseTongue">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deCommandery</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCEarlyFort">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCChurchWagon">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Church</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCRussianTongue">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deCommandery</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCItalianTongue">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deCommandery</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="deEUMapBudapestRestoreTCBuildLimit">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="-1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="0.00" subtype="BuildLimit" relativity="Absolute" hidetooltip="">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCReconquista">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="20.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">ypNatMercConquistador</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">ypNatMercConquistador</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCShipNuestrasSenoras">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deMercBattleship</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCTrattoria">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="3.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">deTavern</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">deTavern</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEChurchPapacy">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deBasilica</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DERevolutionHungaryMaltese">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Outpost</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCUnlockFort3">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHMOttomanFixSettlerBuildLimit">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="20.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Settler</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Settler</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="deUnknownTCBL3">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="deUnknownTCBL4">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="deUnknownTCBL5">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEUnknownCommanderyWagonFix">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="20.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">SettlerWagon</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">SettlerWagon</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="deUnknownTavernWagon">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deTavern</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="deUnknownFewerVillsCivSpecific">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Percent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="0.00" subtype="BuildLimit" relativity="Absolute" hidetooltip="">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="deUnknownOverpop">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="20.00" subtype="PopulationCapExtra" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="1.10" subtype="BuildLimit" relativity="Percent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="1.10" subtype="BuildLimit" relativity="Percent">
+        <target type="ProtoUnit">AbstractHouse</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="1.10" subtype="BuildLimit" relativity="Percent">
+        <target type="ProtoUnit">Herdable</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="1.10" subtype="BuildLimit" relativity="Percent">
+        <target type="ProtoUnit">AbstractHealer</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="deUnknownMayanAlliance">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="10.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">deREVNativeVillager</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">deREVNativeVillager</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEUnknownSaloonFix">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Saloon</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="0.00" subtype="BuildLimit" relativity="Absolute" hidetooltip="">
+        <target type="ProtoUnit">Saloon</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEGermanAlliesHabsburg">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="8.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deNatLineInfantry</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="6.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deNatMountedInfantryRider</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="6.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deNatMountedInfantry</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEGermanAlliesHanover">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="8.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deNatBrunswicker</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="6.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deNatTotenkopf</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="3.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">deNatMercDrummer</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">deNatMercDrummer</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEGermanAlliesOldenburg">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="7.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deNatRoyalHunter</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="8.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deNatNorthernMusketeer</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEGermanAlliesWettin">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="10.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deNatTrabant</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="7.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deNatSaxonCuirassier</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEGermanAlliesWittelsbach">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="5.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deNatMountainTrooper</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="5.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deNatChevauleger</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEPoliticianImam">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Church</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCREVCantinieres">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="4.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">FieldHospital</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DERevolutionFranceNE">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Factory</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Factory</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCMercenaryCampsGerman">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="3.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deTavern</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCREVBankWagons">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Bank</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEUnknownMoroccanAlliance">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="10.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">deBarbarySpearman</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="10.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">deBarbaryArcher</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="10.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">deBarbaryCavalry</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="8.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">deBarbarySkirmisher</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="8.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">deBedouinHorseArcher</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">deBarbarySpearman</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">deBarbaryArcher</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">deBarbaryCavalry</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">deBarbarySkirmisher</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">deBedouinHorseArcher</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEUnknownAllianceLakota">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="5.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">NatAxeRiderDogSoldier</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">NatAxeRiderDogSoldier</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEUnknownNatIroquoisLeague">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="BasePercent">
+        <target type="ProtoUnit">NatTomahawk</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="BasePercent">
+        <target type="ProtoUnit">NatMantlet</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="0.00" subtype="BuildLimit" relativity="Absolute" hidetooltip="">
+        <target type="ProtoUnit">NatTomahawk</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEUnknownAllianceCherokee">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="12.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">SPCCherokeeArcher</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="8.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">SPCCherokeeHorseArcher</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">SPCCherokeeArcher</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">SPCCherokeeHorseArcher</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEUnknownAllianceTengri">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="8.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">ypMongolScout</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">ypMongolScout</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEUnknownAllianceSomalis">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="10.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">deSPCHornSpearman</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">deSPCHornSpearman</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEUnknownAllianceSaltpeter">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="10.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">YPPetTiger</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="5.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">YPPetRhino</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="3.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">dePetElephant</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">YPPetTiger</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">YPPetRhino</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">dePetElephant</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DELombardyWagonDeposit">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deLombard</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEUnknownHausaMosqueEnabler">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Church</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deTrainMosqueWagon</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEUnknownEthiopiaChurchEnabler">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Church</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deTrainMosqueWagon</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEUnknownMonasteryEnabler">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">ypMonastery</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEUnknownChurchEnabler">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Church</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEUnknownChurchEnablerSpain">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Church</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEUnknownChurchEnablerOttomans">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Church</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEUnknownChurchEnablerUSA">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Church</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEREVSouthAfricaBritishBankShadow">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.0" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Bank</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Bank</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCMilyutinReforms">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="-1.00" subtype="BuildLimit" relativity="Override">
+        <target type="ProtoUnit">deNatMercNorthernMusketeer</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Override">
+        <target type="ProtoUnit">deNatMercNorthernMusketeer</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCAztecFort">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deMayaCastle</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCREVArmfeltsAutonomy">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="4.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Blockhouse</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCREVCitizenshipHaiti">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.20" subtype="BuildLimit" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractNativeWarrior</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEMaroonAlliesYoruba">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="20.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deNatMercYorubaRider</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="30.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deNatMercYorubaLegionary</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">deNatMercYorubaRider</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">deNatMercYorubaLegionary</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCREVPhanariotes">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="-1.00" subtype="BuildLimit" relativity="Override">
+        <target type="ProtoUnit">deNatMercBoyar</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="-1.00" subtype="BuildLimit" relativity="Override">
+        <target type="ProtoUnit">deNatMercEvzone</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Outpost</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Blockhouse</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Override">
+        <target type="ProtoUnit">deNatMercBoyar</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Override">
+        <target type="ProtoUnit">deNatMercEvzone</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCBashkirRebellion">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="-1.00" subtype="BuildLimit" relativity="Override">
+        <target type="ProtoUnit">deNatMercTatarArcher</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Override">
+        <target type="ProtoUnit">deNatMercTatarArcher</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="RevExcessiveTaxation">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Bank</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCREVBahia">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Church</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCREVDonatarios">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCREVLima">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">deCathedral</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">deCathedral</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCREVQuebec">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCREVLegionHungarian">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Outpost</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Blockhouse</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCREVTrattoria">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deTavern</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCBelandaHitam">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="30.00" subtype="BuildLimit" relativity="Override">
+        <target type="ProtoUnit">deNatMercAkanMusketeer</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Override">
+        <target type="ProtoUnit">deNatMercAkanMusketeer</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCREVRussianExpArmy">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Outpost</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Blockhouse</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCREVShipGrenadiersRepeat">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Outpost</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Blockhouse</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCREVShipFalconetsBalkan">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Outpost</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Blockhouse</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCREVRidingSchool">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Outpost</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Blockhouse</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCREVCavalryCombat">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Outpost</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Blockhouse</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCREVOutlawMercCombat">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Outpost</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Blockhouse</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCREVShipCavArchers">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Outpost</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Blockhouse</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCExtensiveFortificationsPolish">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="BasePercent">
+        <target type="ProtoUnit">Outpost</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCREVUnionJagiellon">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="-1.00" subtype="BuildLimit" relativity="Override">
+        <target type="ProtoUnit">deNatMercLipkaTatar</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="-1.00" subtype="BuildLimit" relativity="Override">
+        <target type="ProtoUnit">deNatMercShockRider</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Override">
+        <target type="ProtoUnit">deNatMercLipkaTatar</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Override">
+        <target type="ProtoUnit">deNatMercShockRider</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCREVRoundChurches">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="9.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Church</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEAge0Polish">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="-8.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deNatMercRoyalArquebusier</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="4.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deNatMercShockRider</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="6.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deNatMercBoyar</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="40.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">deConsulateJanissary</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">deConsulateJanissary</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="500.00" subtype="PopulationCap" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="2.00" subtype="AutoGatherBonus" relativity="Assign">
+        <target type="Player" />
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEFortressizePolish">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">CoveredWagon</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEFortressizeDanish">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">CoveredWagon</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCVilniusFortifications">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCREVDistillation">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="6.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deTavern</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCRoyalSaltworks">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deMineSaltBuildable</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCShipSaltMineWagonPolish">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deMineSaltBuildable</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCWodkaDistillery">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deTavern</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCPolishRoyalShadow">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="8.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deNatMercLipkaTatar</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="5.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deNatMercCompanion</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCContractNatMercsRoyalArquebusiers">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="-1.00" subtype="BuildLimit" relativity="Override">
+        <target type="ProtoUnit">deNatMercRoyalArquebusier</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Override">
+        <target type="ProtoUnit">deNatMercRoyalArquebusier</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCREVHonved">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Outpost</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Blockhouse</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEIndependence">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">xpIronclad</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DESejmNatives1">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.20" subtype="BuildLimit" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractNativeWarrior</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DESPCNavalDoctrine">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">AbstractWarship</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DESPCShipsOfTheLine">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deMercBattleship</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DERevolutionLivonia">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCREVPrussianGeneral">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCREVAvisos">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">xpIronclad</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DESPCHavanaHeatSetup">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="30.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Settler</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">TradingPost</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Settler</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">TradingPost</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCREVMonasticGranges">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Church</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deChurchPolish</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCREVRigaBlackheads">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Bank</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCREVTeutonCastle">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEREVChurchDistilleries">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="3.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deTavern</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DESPCMonasticGranges">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Church</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deChurchPolish</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DESPCTeutonCastle">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEIndependenceChinese">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="-1.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">ypNatMercRattanShield</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">ypNatMercRattanShield</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEIndependenceAsians">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">ypMonastery</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCREVHandMortar">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Outpost</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Blockhouse</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEIndependenceEuropeans">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Factory</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="-1.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Church</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Factory</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Church</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEIndependenceSpanish">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deMercBattleship</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEIndependenceDutch">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Bank</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="5.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Settler</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEIndependenceSwedish">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="-1.00" subtype="BuildLimit" relativity="Override">
+        <target type="ProtoUnit">deNatMercRoyalArquebusier</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">deProspectorWagon</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Override">
+        <target type="ProtoUnit">deNatMercRoyalArquebusier</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">deProspectorWagon</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEIndependenceItalians">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="-1.00" subtype="BuildLimit" relativity="Assign" hidetooltip="">&gt;<target type="ProtoUnit">deBasilica</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign" hidetooltip="">
+        <target type="ProtoUnit">deBasilica</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEIndependenceMaltese">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="6.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">SettlerWagon</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="-1.00" subtype="BuildLimit" relativity="Assign" hidetooltip="">
+        <target type="ProtoUnit">Church</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">SettlerWagon</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign" hidetooltip="">
+        <target type="ProtoUnit">Church</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEIndependencePolish">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Factory</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="-1.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">deChurchPolish</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Factory</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">deChurchPolish</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEIndependenceDanish">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="3.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deChurchDanish</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEIndependenceNatives">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">CommunityPlaza</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEIndependenceAztecs">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.50" subtype="BuildLimit" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractDefensiveBuilding</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEIndependenceInca">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.20" subtype="BuildLimit" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractNativeWarrior</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEIndependenceIndustrializeAmericans">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Factory</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Factory</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEIndependenceUnitedStates">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Factory</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="-1.00" subtype="BuildLimit" relativity="Assign" hidetooltip="">
+        <target type="ProtoUnit">Church</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Factory</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign" hidetooltip="">
+        <target type="ProtoUnit">Church</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEIndependenceMexicans">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Factory</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="-1.00" subtype="BuildLimit" relativity="Assign" hidetooltip="">&gt;<target type="ProtoUnit">deCathedral</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Factory</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign" hidetooltip="">
+        <target type="ProtoUnit">deCathedral</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEIndependenceDaimyoIndustrial">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">ypSPCDaimyoTadaoki</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">ypSPCDaimyoTadaoki</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DENatHabsburgHajduks">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Outpost</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Blockhouse</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DENatHabsburgMagyarHussars">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Outpost</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Blockhouse</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEBigMarketNewYearIndependence">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEIndependencePoliticianImamShadow">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="-1.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Church</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Church</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="Age0British">
+    <effects>
+      <effect mergeMode="add" type="Data" amount="500.00" subtype="PopulationCap" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="2.00" subtype="AutoGatherBonus" relativity="Assign">
+        <target type="Player" />
+      </effect>
+    </effects>
+  </tech>
+  <tech name="Age0Portuguese">
+    <effects>
+      <effect mergeMode="add" type="Data" amount="500.00" subtype="PopulationCap" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="2.00" subtype="AutoGatherBonus" relativity="Assign">
+        <target type="Player" />
+      </effect>
+    </effects>
+  </tech>
+  <tech name="Age0XPIroquois">
+    <effects>
+      <effect mergeMode="add" type="Data" amount="500.00" subtype="PopulationCap" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="2.00" subtype="AutoGatherBonus" relativity="Assign">
+        <target type="Player" />
+      </effect>
+    </effects>
+  </tech>
+  <tech name="Age0XPAztec">
+    <effects>
+      <effect mergeMode="add" type="Data" amount="500.00" subtype="PopulationCap" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="2.00" subtype="AutoGatherBonus" relativity="Assign">
+        <target type="Player" />
+      </effect>
+    </effects>
+  </tech>
+  <tech name="YPAge0Japanese">
+    <effects>
+      <effect mergeMode="add" type="Data" amount="500.00" subtype="PopulationCap" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="2.00" subtype="AutoGatherBonus" relativity="Assign">
+        <target type="Player" />
+      </effect>
+    </effects>
+  </tech>
+  <tech name="YPAge0Chinese">
+    <effects>
+      <effect mergeMode="add" type="Data" amount="500.00" subtype="PopulationCap" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="2.00" subtype="AutoGatherBonus" relativity="Assign">
+        <target type="Player" />
+      </effect>
+    </effects>
+  </tech>
+  <tech name="YPAge0Indians">
+    <effects>
+      <effect mergeMode="add" type="Data" amount="500.00" subtype="PopulationCap" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="2.00" subtype="AutoGatherBonus" relativity="Assign">
+        <target type="Player" />
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEAge0Ethiopian">
+    <effects>
+      <effect mergeMode="add" type="Data" amount="500.00" subtype="PopulationCap" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="2.00" subtype="AutoGatherBonus" relativity="Assign">
+        <target type="Player" />
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEAge0Hausa">
+    <effects>
+      <effect mergeMode="add" type="Data" amount="500.00" subtype="PopulationCap" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="2.00" subtype="AutoGatherBonus" relativity="Assign">
+        <target type="Player" />
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEAge0Maltese">
+    <effects>
+      <effect mergeMode="add" type="Data" amount="500.00" subtype="PopulationCap" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="2.00" subtype="AutoGatherBonus" relativity="Assign">
+        <target type="Player" />
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEAge0Danish">
+    <effects>
+      <effect mergeMode="add" type="Data" amount="500.00" subtype="PopulationCap" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="2.00" subtype="AutoGatherBonus" relativity="Assign">
+        <target type="Player" />
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCREVCarlsbadDecrees">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="-200.00" subtype="PopulationCap" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCBlueberriesShadow">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="200" subtype="InventoryAmount" resource="Food" relativity="Absolute">
+        <target type="ProtoUnit">deTorpBush</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="1000.00" subtype="InventoryAmount" resource="Food" relativity="Absolute">
+        <target type="ProtoUnit">deTorpBush</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCKilishiJerky">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="100.00" subtype="CarryCapacity" resource="Food" relativity="Absolute">
+        <target type="ProtoUnit">AbstractBovine</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="500.00" subtype="CarryCapacity" resource="Food" relativity="Absolute">
+        <target type="ProtoUnit">AbstractBovine</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="60.00" subtype="CarryCapacity" resource="Food" relativity="Absolute">
+        <target type="ProtoUnit">AbstractCaprine</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="300.00" subtype="CarryCapacity" resource="Food" relativity="Absolute">
+        <target type="ProtoUnit">AbstractCaprine</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="XPTrickle">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="0.01" subtype="MinimumResourceTrickleRate" resource="XP" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="10.00" subtype="MaximumResourceTrickleRate" resource="XP" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="ResourceTrickleRate" resource="XP" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="0.02" subtype="MinimumResourceTrickleRate" resource="XP" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="20.00" subtype="MaximumResourceTrickleRate" resource="XP" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="4.00" subtype="ResourceTrickleRate" resource="XP" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+    </effects>
+  </tech>
+  <tech name="TreasureShipTrickle">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="MaximumResourceTrickleRate" resource="Gold" relativity="Absolute">
+        <target type="ProtoUnit">SPCTreasureShip</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="4.00" subtype="MaximumResourceTrickleRate" resource="Gold" relativity="Absolute">
+        <target type="ProtoUnit">SPCTreasureShip</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCCheapChurchTeam">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="0.10" subtype="ResourceTrickleRate" resource="XP" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="0.20" subtype="ResourceTrickleRate" resource="XP" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCXPCapitalism">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.60" subtype="ResourceTrickleRate" resource="Gold" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="3.20" subtype="ResourceTrickleRate" resource="Gold" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCXPColbertism">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.50" subtype="ResourceTrickleRate" resource="Food" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="3.00" subtype="ResourceTrickleRate" resource="Food" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCXPDistributivism">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.25" subtype="ResourceTrickleRate" resource="Wood" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="2.50" subtype="ResourceTrickleRate" resource="Wood" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCXPEarthBounty">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="ResourceTrickleRate" resource="Gold" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="4.00" subtype="ResourceTrickleRate" resource="Gold" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+    </effects>
+  </tech>
+  <tech name="YPHCForeignLogging">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.35" subtype="ResourceTrickleRate" resource="Wood" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="4.70" subtype="ResourceTrickleRate" resource="Wood" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+    </effects>
+  </tech>
+  <tech name="ypBigConsulateDutch">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="0.80" subtype="ResourceTrickleRate" resource="Gold" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="1.60" subtype="ResourceTrickleRate" resource="Gold" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+    </effects>
+  </tech>
+  <tech name="ypBigConsulateSpanish">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="0.80" subtype="ResourceTrickleRate" resource="XP" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="1.60" subtype="ResourceTrickleRate" resource="XP" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+    </effects>
+  </tech>
+  <tech name="ypBigSequesterDutch">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="-0.80" subtype="ResourceTrickleRate" resource="Gold" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="-1.60" subtype="ResourceTrickleRate" resource="Gold" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+    </effects>
+  </tech>
+  <tech name="ypBigSequesterSpanish">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="-0.80" subtype="ResourceTrickleRate" resource="XP" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="-1.60" subtype="ResourceTrickleRate" resource="XP" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+    </effects>
+  </tech>
+  <tech name="ypConsulateGermansCoinTrickle">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.65" subtype="ResourceTrickleRate" resource="Gold" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="3.30" subtype="ResourceTrickleRate" resource="Gold" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+    </effects>
+  </tech>
+  <tech name="ypConsulateGermansFoodTrickle">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.50" subtype="ResourceTrickleRate" resource="Food" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="3.00" subtype="ResourceTrickleRate" resource="Food" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+    </effects>
+  </tech>
+  <tech name="ypConsulateGermansWoodTrickle">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.25" subtype="ResourceTrickleRate" resource="Wood" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="2.50" subtype="ResourceTrickleRate" resource="Wood" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+    </effects>
+  </tech>
+  <tech name="ypBigSequesterRemoveClone1">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="-2.50" subtype="ResourceTrickleRate" resource="Trade" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="-5.00" subtype="ResourceTrickleRate" resource="Trade" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+    </effects>
+  </tech>
+  <tech name="YPHCAgrarianism">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.25" subtype="ResourceTrickleRate" resource="Wood" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="2.50" subtype="ResourceTrickleRate" resource="Wood" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+    </effects>
+  </tech>
+  <tech name="ypBigConsulateSPCDutch">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="0.80" subtype="ResourceTrickleRate" resource="Gold" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="1.60" subtype="ResourceTrickleRate" resource="Gold" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+    </effects>
+  </tech>
+  <tech name="ypBigSequesterSPCDutch">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="-0.80" subtype="ResourceTrickleRate" resource="Gold" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="-1.60" subtype="ResourceTrickleRate" resource="Gold" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+    </effects>
+  </tech>
+  <tech name="ypConsulateJapaneseMeijiRestoration">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="ResourceTrickleRate" resource="Trade" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="4.00" subtype="ResourceTrickleRate" resource="Trade" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+    </effects>
+  </tech>
+  <tech name="YPHCRainbowTrickleIndians">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="0.35" subtype="ResourceTrickleRate" resource="Wood" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="0.35" subtype="ResourceTrickleRate" resource="Gold" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="0.15" subtype="ResourceTrickleRate" resource="Trade" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="0.15" subtype="ResourceTrickleRate" resource="XP" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="0.35" subtype="ResourceTrickleRate" resource="Food" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="0.10" subtype="ResourceTrickleRate" resource="Influence" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="0.70" subtype="ResourceTrickleRate" resource="Wood" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="0.70" subtype="ResourceTrickleRate" resource="Gold" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="0.30" subtype="ResourceTrickleRate" resource="Trade" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="0.30" subtype="ResourceTrickleRate" resource="XP" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="0.70" subtype="ResourceTrickleRate" resource="Food" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="0.20" subtype="ResourceTrickleRate" resource="Influence" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+    </effects>
+  </tech>
+  <tech name="YPHCRainbowTrickle">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="0.35" subtype="ResourceTrickleRate" resource="Wood" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="0.35" subtype="ResourceTrickleRate" resource="Gold" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="0.15" subtype="ResourceTrickleRate" resource="Trade" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="0.15" subtype="ResourceTrickleRate" resource="XP" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="0.35" subtype="ResourceTrickleRate" resource="Food" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="0.70" subtype="ResourceTrickleRate" resource="Wood" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="0.70" subtype="ResourceTrickleRate" resource="Gold" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="0.30" subtype="ResourceTrickleRate" resource="Trade" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="0.30" subtype="ResourceTrickleRate" resource="XP" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="0.70" subtype="ResourceTrickleRate" resource="Food" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+    </effects>
+  </tech>
+  <tech name="YPHCRainbowTrickleTeam">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="0.30" subtype="ResourceTrickleRate" resource="Wood" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="0.30" subtype="ResourceTrickleRate" resource="Gold" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="0.30" subtype="ResourceTrickleRate" resource="Food" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="0.10" subtype="ResourceTrickleRate" resource="Trade" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="0.10" subtype="ResourceTrickleRate" resource="Influence" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="0.10" subtype="ResourceTrickleRate" resource="XP" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="0.60" subtype="ResourceTrickleRate" resource="Wood" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="0.60" subtype="ResourceTrickleRate" resource="Gold" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="0.60" subtype="ResourceTrickleRate" resource="Food" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="0.20" subtype="ResourceTrickleRate" resource="Trade" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="0.20" subtype="ResourceTrickleRate" resource="Influence" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="0.20" subtype="ResourceTrickleRate" resource="XP" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCREVMinasGerais">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="3.30" subtype="ResourceTrickleRate" resource="Gold" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="6.60" subtype="ResourceTrickleRate" resource="Gold" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCREVAcehExports">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="4.65" subtype="ResourceTrickleRate" resource="Food" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="9.30" subtype="ResourceTrickleRate" resource="Food" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCImmigrantsSpanish">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.70" subtype="ResourceTrickleRate" resource="XP" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="3.40" subtype="ResourceTrickleRate" resource="XP" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEChurchPennsylvaniaPound">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.50" subtype="ResourceTrickleRate" resource="Gold" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="5.00" subtype="ResourceTrickleRate" resource="Gold" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEVermontCoppersImprovedPennsylvaniaPoundShadow">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="0.125" subtype="ResourceTrickleRate" resource="Gold" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="0.250" subtype="ResourceTrickleRate" resource="Gold" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEVermontCoppersImprovedCapitalismShadow">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="0.0825" subtype="ResourceTrickleRate" resource="Gold" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="0.1650" subtype="ResourceTrickleRate" resource="Gold" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+    </effects>
+  </tech>
+  <tech name="deDefaultInfluenceTrickle">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="0.15" subtype="ResourceTrickleRate" resource="Influence" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="0.30" subtype="ResourceTrickleRate" resource="Influence" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+    </effects>
+  </tech>
+  <tech name="afTreasureTrickle">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="0.45" subtype="ResourceTrickleRate" resource="Gold" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="0.90" subtype="ResourceTrickleRate" resource="Gold" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+    </effects>
+  </tech>
+  <tech name="afTreasureTrickleFood">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="0.63" subtype="ResourceTrickleRate" resource="Food" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="1.26" subtype="ResourceTrickleRate" resource="Food" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+    </effects>
+  </tech>
+  <tech name="afTreasureTrickleWood">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="0.375" subtype="ResourceTrickleRate" resource="Wood" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="0.750" subtype="ResourceTrickleRate" resource="Wood" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+    </effects>
+  </tech>
+  <tech name="afTreasureTrickleXP">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="0.25" subtype="ResourceTrickleRate" resource="XP" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="0.50" subtype="ResourceTrickleRate" resource="XP" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCFedMXSierraMadre">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="3.00" subtype="ResourceTrickleRate" resource="Wood" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="6.00" subtype="ResourceTrickleRate" resource="Wood" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCREVMXCapitalism">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.65" subtype="ResourceTrickleRate" resource="Gold" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="3.30" subtype="ResourceTrickleRate" resource="Gold" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCTeaExport">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="0.35" subtype="ResourceTrickleRate" resource="Trade" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="0.70" subtype="ResourceTrickleRate" resource="Trade" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCSicilianSupply">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.75" subtype="ResourceTrickleRate" resource="Food" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="5.50" subtype="ResourceTrickleRate" resource="Food" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DESPCZlotyTax">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="50.00" subtype="TradeRouteBonusTeam" resource="Gold" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="100.00" subtype="TradeRouteBonusTeam" resource="Gold" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEMonasteryPhanarHesychasm">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.50" subtype="DamageTimeoutTrickle" resource="XP" timeout="30.00" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="5.00" subtype="DamageTimeoutTrickle" resource="XP" timeout="30.00" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+    </effects>
+  </tech>
+  <tech name="deUnknownHandicap">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.05" subtype="AutoGatherBonus" relativity="Assign">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="2.10" subtype="AutoGatherBonus" relativity="Assign">
+        <target type="Player" />
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCExportTradeIndians">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="0.75" subtype="ResourceTrickleRate" resource="Trade" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="1.50" subtype="ResourceTrickleRate" resource="Trade" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEUnknownSaadianMadrasa">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="ResourceTrickleRate" resource="XP" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="2.00" subtype="ResourceTrickleRate" resource="XP" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCREVImmigrantsEuropean">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="0.45" subtype="ResourceTrickleRate" resource="XP" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="0.90" subtype="ResourceTrickleRate" resource="XP" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCREVAmazonia">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="2.00" subtype="ResourceTrickleRate" resource="Wood" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="4.00" subtype="ResourceTrickleRate" resource="Wood" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCColbertismTeam">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.8" subtype="ResourceTrickleRate" resource="Food" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="3.6" subtype="ResourceTrickleRate" resource="Food" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEHCWoodTrickleTeam">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="0.75" subtype="ResourceTrickleRate" resource="Wood" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="1.50" subtype="ResourceTrickleRate" resource="Wood" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEStoryModeGeneral">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.50" subtype="AutoGatherBonus" relativity="Assign">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="3.00" subtype="AutoGatherBonus" relativity="Assign">
+        <target type="Player" />
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DELudicrousModeGeneral">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="1.20" subtype="AutoGatherBonus" relativity="Assign">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="2.40" subtype="AutoGatherBonus" relativity="Assign">
+        <target type="Player" />
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DENatSamiDuodji">
+    <effects>
+      <effect mergeMode="remove" type="Data2" amount="0.35" subtype="TrickleByUnitType" resource="Wood" unittype="deNatNoaidi" subciv="Sami" relativity="Assign">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="remove" type="Data2" amount="0.35" subtype="TrickleByUnitType" resource="Wood" unittype="deNatMercNoaidi" relativity="Assign" hidetooltip="">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data2" amount="0.70" subtype="TrickleByUnitType" resource="Wood" unittype="deNatNoaidi" subciv="Sami" relativity="Assign">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data2" amount="0.70" subtype="TrickleByUnitType" resource="Wood" unittype="deNatMercNoaidi" relativity="Assign" hidetooltip="">
+        <target type="Player" />
+      </effect>
+    </effects>
+  </tech>
+  <tech name="deConsulateSpanishIndependenceBonusShadow">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="0.80" subtype="ResourceTrickleRate" resource="Trade" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="1.60" subtype="ResourceTrickleRate" resource="Trade" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+    </effects>
+  </tech>
+  <tech name="deTreasureTrickleCoin">
+    <effects>
+      <effect mergeMode="remove" type="Data" amount="0.25" subtype="ResourceTrickleRate" resource="Gold" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+      <effect mergeMode="add" type="Data" amount="0.50" subtype="ResourceTrickleRate" resource="Gold" relativity="Absolute">
+        <target type="Player" />
+      </effect>
+    </effects>
+  </tech>
+</techtreemods>

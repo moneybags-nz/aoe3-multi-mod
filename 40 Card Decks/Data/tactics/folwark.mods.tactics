@@ -1,0 +1,6 @@
+<tacticsmods>
+  <action>
+    <name stringid="113171">AreaGatherHerdable</name>
+    <modifyamount>6.0</modifyamount>
+  </action>
+</tacticsmods>
