@@ -13,7 +13,8 @@ The mod supports all 24 playable civilizations.
 | Human population cap | 300 from the start. You can train units without building houses. Buildings still provide their other benefits. |
 | Skirmish AI population target | 200 per computer player on Hard, Hardest and Extreme. Easy, Standard and Moderate keep their usual targets of 40, 70 and 120. |
 | Home City decks | Up to 40 cards, with 10 per Age. Normal shipment costs and repeat limits still apply. |
-| Buildings | 99 per limited building type once unlocked. |
+| Outposts and equivalent towers | Standard build limits and upgrades for humans and AI. See [Tower limits](#tower-limits). |
+| Other buildings | 99 per limited building type once unlocked. |
 | Units | 200 per limited unit type. Shared limits still apply, and unlimited units stay unlimited. |
 | Trees | 3,000 wood per tree. Mango groves hold 25,000 wood. |
 | Other natural resources | 5× the stock in mines, berry bushes, hunts and fish. Livestock start with 5× their usual stock and have 5× the capacity. |
@@ -21,6 +22,18 @@ The mod supports all 24 playable civilizations.
 | Passive income | 2× automatic income from sources including banks, factories, trade routes and trickle cards. |
 
 A standard settler chops **1 wood per second** before upgrades. With 3,000 wood available, a standard tree lasts five times as long as in the base game with the same number of settlers.
+
+### Tower limits
+
+The AI uses the tower build limit to calculate how far from its base to look for building sites. Raising that limit to 99 can cause repeated searches across large areas of the map. The mod now leaves these base limits to the game.
+
+| Building | Base limit per type |
+| --- | ---: |
+| Outpost, Blockhouse, War Hut, Nobles’ Hut, Tower and Watch Tower | 7 |
+| Asian Castle | 5 |
+| Inca Stronghold | 1 |
+
+Civilization bonuses, cards and technologies can change these limits. Regional and scenario variants also use their own game defaults. Forts and other buildings outside this group keep their existing mod limits.
 
 ### How the AI limit works
 
@@ -33,11 +46,12 @@ The game gives every player 300 housing slots. At startup, the standard Skirmish
 3. Open the numbered folder for your active profile, then open `mods\local`. Create those folders if needed.
 4. Copy the **40 Card Decks** folder from inside `aoe3-multi-mod-main` into `local`. The file `info.json` should sit directly inside `40 Card Decks`.
 5. Launch the game and open **Tools → Mods → Installed Mods**. Enable **40 Card Decks** and disable overlapping data mods or other mods that replace `aiLoaderStandard.xs`.
-6. Restart the game and start a **new Skirmish**.
+6. Restart the game and start a **new Skirmish**. An older save may still contain Outpost construction plans from the previous version.
 
 ### Quick check
 
 - At the start of the match, the population display should show **300** as the capacity.
+- Check a standard Outpost before any build-limit bonuses apply. Its limit should be **7**.
 - If you use the AI debugger, check for `40 Card Decks AI population target = 200` on Hard or higher.
 - Select an untouched tree. It should show **3,000 wood**.
 - Select an untouched standard berry bush. It should contain **5,000 food**.

@@ -117,12 +117,6 @@
       <effect mergeMode="remove" type="Data" amount="20.00" subtype="PopulationCapExtra" relativity="Absolute">
         <target type="Player" />
       </effect>
-      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Assign">
-        <target type="ProtoUnit">Blockhouse</target>
-      </effect>
-      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
-        <target type="ProtoUnit">Blockhouse</target>
-      </effect>
     </effects>
   </tech>
   <tech name="ChurchCoffeeTrade">
@@ -299,22 +293,6 @@
       </effect>
     </effects>
   </tech>
-  <tech name="HCExtensiveFortifications">
-    <effects>
-      <effect mergeMode="remove" type="Data" amount="6.00" subtype="BuildLimit" relativity="Absolute">
-        <target type="ProtoUnit">Blockhouse</target>
-      </effect>
-      <effect mergeMode="remove" type="Data" amount="6.00" subtype="BuildLimit" relativity="Absolute">
-        <target type="ProtoUnit">Outpost</target>
-      </effect>
-      <effect mergeMode="remove" type="Data" amount="6.00" subtype="BuildLimit" relativity="Absolute">
-        <target type="ProtoUnit">WarHut</target>
-      </effect>
-      <effect mergeMode="remove" type="Data" amount="4.00" subtype="BuildLimit" relativity="Absolute">
-        <target type="ProtoUnit">ypCastle</target>
-      </effect>
-    </effects>
-  </tech>
   <tech name="SPCExtraTCAge2">
     <effects>
       <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
@@ -448,27 +426,10 @@
       </effect>
     </effects>
   </tech>
-  <tech name="HCXPExtensiveFortifications2">
-    <effects>
-      <effect mergeMode="remove" type="Data" amount="6.00" subtype="BuildLimit" relativity="Absolute">
-        <target type="ProtoUnit">WarHut</target>
-      </effect>
-    </effects>
-  </tech>
   <tech name="FortressizeXPSPC">
     <effects>
       <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
         <target type="ProtoUnit">TownCenter</target>
-      </effect>
-    </effects>
-  </tech>
-  <tech name="HCXPExtensiveFortificationsAztec">
-    <effects>
-      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="BasePercent">
-        <target type="ProtoUnit">WarHut</target>
-      </effect>
-      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="BasePercent">
-        <target type="ProtoUnit">NoblesHut</target>
       </effect>
     </effects>
   </tech>
@@ -707,16 +668,6 @@
       </effect>
     </effects>
   </tech>
-  <tech name="YPHCExtensiveFortifications">
-    <effects>
-      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="BasePercent">
-        <target type="ProtoUnit">ypCastle</target>
-      </effect>
-      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
-        <target type="ProtoUnit">Blockhouse</target>
-      </effect>
-    </effects>
-  </tech>
   <tech name="YPHCShipCoveredWagonsIndians">
     <effects>
       <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
@@ -728,13 +679,6 @@
     <effects>
       <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
         <target type="ProtoUnit">TownCenter</target>
-      </effect>
-    </effects>
-  </tech>
-  <tech name="YPHCExtensiveFortifications2">
-    <effects>
-      <effect mergeMode="remove" type="Data" amount="4.00" subtype="BuildLimit" relativity="Absolute">
-        <target type="ProtoUnit">ypCastle</target>
       </effect>
     </effects>
   </tech>
@@ -759,13 +703,6 @@
     <effects>
       <effect mergeMode="remove" type="Data" amount="4.00" subtype="BuildLimit" relativity="Absolute">
         <target type="ProtoUnit">ypSettlerIndian</target>
-      </effect>
-    </effects>
-  </tech>
-  <tech name="YPHCExtensiveFortificationsIndians">
-    <effects>
-      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="BasePercent">
-        <target type="ProtoUnit">ypCastle</target>
       </effect>
     </effects>
   </tech>
@@ -797,13 +734,6 @@
     <effects>
       <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
         <target type="ProtoUnit">TownCenter</target>
-      </effect>
-    </effects>
-  </tech>
-  <tech name="ypHCExtensiveFortificationsJapan">
-    <effects>
-      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="BasePercent">
-        <target type="ProtoUnit">ypCastle</target>
       </effect>
     </effects>
   </tech>
@@ -849,9 +779,6 @@
   <tech name="DEIndustrializeInca">
     <effects>
       <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
-        <target type="ProtoUnit">deIncaStronghold</target>
-      </effect>
-      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
         <target type="ProtoUnit">deChasqui</target>
       </effect>
     </effects>
@@ -859,17 +786,7 @@
   <tech name="DEImperializeInca">
     <effects>
       <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
-        <target type="ProtoUnit">deIncaStronghold</target>
-      </effect>
-      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
         <target type="ProtoUnit">deChasqui</target>
-      </effect>
-    </effects>
-  </tech>
-  <tech name="DEHCMachuPicchu">
-    <effects>
-      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
-        <target type="ProtoUnit">deIncaStronghold</target>
       </effect>
     </effects>
   </tech>
@@ -1064,31 +981,8 @@
       <effect mergeMode="remove" type="Data" amount="5.00" subtype="BuildLimit" relativity="Absolute">
         <target type="ProtoUnit">deTavern</target>
       </effect>
-      <effect mergeMode="remove" type="Data" amount="15.00" subtype="BuildLimit" relativity="Assign">
-        <target type="ProtoUnit">Blockhouse</target>
-      </effect>
       <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
         <target type="ProtoUnit">Skirmisher</target>
-      </effect>
-      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
-        <target type="ProtoUnit">Blockhouse</target>
-      </effect>
-    </effects>
-  </tech>
-  <tech name="DERevolutionHungaryOttoman">
-    <effects>
-      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
-        <target type="ProtoUnit">Outpost</target>
-      </effect>
-    </effects>
-  </tech>
-  <tech name="DERevolutionRomania">
-    <effects>
-      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
-        <target type="ProtoUnit">Outpost</target>
-      </effect>
-      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
-        <target type="ProtoUnit">Blockhouse</target>
       </effect>
     </effects>
   </tech>
@@ -1142,133 +1036,13 @@
       </effect>
     </effects>
   </tech>
-  <tech name="DEHCREVWallachianArchers">
-    <effects>
-      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
-        <target type="ProtoUnit">Outpost</target>
-      </effect>
-      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
-        <target type="ProtoUnit">Blockhouse</target>
-      </effect>
-    </effects>
-  </tech>
-  <tech name="DEHCREVShipHorseArtillery">
-    <effects>
-      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
-        <target type="ProtoUnit">Outpost</target>
-      </effect>
-      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
-        <target type="ProtoUnit">Blockhouse</target>
-      </effect>
-    </effects>
-  </tech>
-  <tech name="DERevolutionHungaryGerman">
-    <effects>
-      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
-        <target type="ProtoUnit">Outpost</target>
-      </effect>
-    </effects>
-  </tech>
-  <tech name="DERevolutionHungaryRussian">
-    <effects>
-      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
-        <target type="ProtoUnit">Blockhouse</target>
-      </effect>
-    </effects>
-  </tech>
-  <tech name="DEHCREVHajduks">
-    <effects>
-      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
-        <target type="ProtoUnit">Outpost</target>
-      </effect>
-      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
-        <target type="ProtoUnit">Blockhouse</target>
-      </effect>
-    </effects>
-  </tech>
-  <tech name="DEHCREVMagyarGrenadiers">
-    <effects>
-      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
-        <target type="ProtoUnit">Outpost</target>
-      </effect>
-      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
-        <target type="ProtoUnit">Blockhouse</target>
-      </effect>
-    </effects>
-  </tech>
-  <tech name="DEHCREVMilitaryFrontier">
-    <effects>
-      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
-        <target type="ProtoUnit">Outpost</target>
-      </effect>
-      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
-        <target type="ProtoUnit">Blockhouse</target>
-      </effect>
-    </effects>
-  </tech>
-  <tech name="DEHCREVCrabats">
-    <effects>
-      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
-        <target type="ProtoUnit">Outpost</target>
-      </effect>
-      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
-        <target type="ProtoUnit">Blockhouse</target>
-      </effect>
-    </effects>
-  </tech>
-  <tech name="DEHCREVPandours">
-    <effects>
-      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
-        <target type="ProtoUnit">Outpost</target>
-      </effect>
-      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
-        <target type="ProtoUnit">Blockhouse</target>
-      </effect>
-    </effects>
-  </tech>
-  <tech name="DEHCREVMagyarHussars">
-    <effects>
-      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
-        <target type="ProtoUnit">Outpost</target>
-      </effect>
-      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
-        <target type="ProtoUnit">Blockhouse</target>
-      </effect>
-    </effects>
-  </tech>
-  <tech name="DEHCREVShipEuropeanFleet">
-    <effects>
-      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
-        <target type="ProtoUnit">Outpost</target>
-      </effect>
-      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
-        <target type="ProtoUnit">Blockhouse</target>
-      </effect>
-    </effects>
-  </tech>
   <tech name="DEHCREVShipFortWagonOutpost">
     <effects>
       <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
         <target type="ProtoUnit">FortFrontier</target>
       </effect>
-      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
-        <target type="ProtoUnit">Outpost</target>
-      </effect>
-      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
-        <target type="ProtoUnit">Blockhouse</target>
-      </effect>
       <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
         <target type="ProtoUnit">FortFrontier</target>
-      </effect>
-    </effects>
-  </tech>
-  <tech name="DEHCREVCitizenshipOutpost">
-    <effects>
-      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
-        <target type="ProtoUnit">Outpost</target>
-      </effect>
-      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
-        <target type="ProtoUnit">Blockhouse</target>
       </effect>
     </effects>
   </tech>
@@ -1338,26 +1112,6 @@
       </effect>
     </effects>
   </tech>
-  <tech name="DEHCREVMagyarHussarsAlt">
-    <effects>
-      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
-        <target type="ProtoUnit">Outpost</target>
-      </effect>
-      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
-        <target type="ProtoUnit">Blockhouse</target>
-      </effect>
-    </effects>
-  </tech>
-  <tech name="DEHCREVRoshiorDragoons">
-    <effects>
-      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
-        <target type="ProtoUnit">Outpost</target>
-      </effect>
-      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
-        <target type="ProtoUnit">Blockhouse</target>
-      </effect>
-    </effects>
-  </tech>
   <tech name="DEHCREVCattleDeliveryArgentina">
     <effects>
       <effect mergeMode="remove" type="Data" amount="8.00" subtype="BuildLimit" relativity="Absolute">
@@ -1386,34 +1140,6 @@
     <effects>
       <effect mergeMode="remove" type="Data" amount="4.00" subtype="BuildLimit" relativity="Absolute">
         <target type="ProtoUnit">Settler</target>
-      </effect>
-    </effects>
-  </tech>
-  <tech name="DEHCExtensiveFortificationsEuropean">
-    <effects>
-      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="BasePercent">
-        <target type="ProtoUnit">Outpost</target>
-      </effect>
-    </effects>
-  </tech>
-  <tech name="DEHCExtensiveFortificationsRussian">
-    <effects>
-      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="BasePercent">
-        <target type="ProtoUnit">Blockhouse</target>
-      </effect>
-    </effects>
-  </tech>
-  <tech name="DEHCExtensiveFortificationsWarchief">
-    <effects>
-      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="BasePercent">
-        <target type="ProtoUnit">WarHut</target>
-      </effect>
-    </effects>
-  </tech>
-  <tech name="DEHCExtensiveFortificationsInca">
-    <effects>
-      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="BasePercent">
-        <target type="ProtoUnit">WarHut</target>
       </effect>
     </effects>
   </tech>
@@ -1475,16 +1201,6 @@
       </effect>
       <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
         <target type="ProtoUnit">SettlerWagon</target>
-      </effect>
-    </effects>
-  </tech>
-  <tech name="DEHCImmigrantsRussian">
-    <effects>
-      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Assign">
-        <target type="ProtoUnit">Blockhouse</target>
-      </effect>
-      <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
-        <target type="ProtoUnit">Blockhouse</target>
       </effect>
     </effects>
   </tech>
@@ -1657,9 +1373,6 @@
       <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
         <target type="ProtoUnit">dePalace</target>
       </effect>
-      <effect mergeMode="remove" type="Data" amount="3.00" subtype="BuildLimit" relativity="Absolute">
-        <target type="ProtoUnit">deTower</target>
-      </effect>
     </effects>
   </tech>
   <tech name="DEHCShipCoveredWagonsAfrica">
@@ -1725,6 +1438,49 @@
     <effects>
       <effect mergeMode="remove" type="Data" amount="4.00" subtype="BuildLimit" relativity="Absolute">
         <target type="ProtoUnit">AbstractOutpost</target>
+      </effect>
+      <!-- Restore the stock bonus only for towers. Other buildings in this class keep their mod limits. -->
+      <effect mergeMode="add" type="Data" amount="4.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Blockhouse</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="4.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Outpost</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="4.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">SPCIncaOutpost</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="4.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">WarHut</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="4.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">NoblesHut</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="4.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">YPOutpostAsian</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="4.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">ypCastle</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="4.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">ypSPCJapaneseOutpost</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="4.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">ypCastleRegicide</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="4.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">ypCastleJapanese</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="4.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">ypCastleIndians</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="4.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deOutpostAfrican</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="4.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deTower</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="4.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">deOutpostAsianTreasure</target>
       </effect>
       <effect mergeMode="remove" type="Data" amount="-1.00" subtype="BuildLimit" relativity="Assign">
         <target type="ProtoUnit">deMalteseGun</target>
@@ -1846,9 +1602,6 @@
     <effects>
       <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
         <target type="ProtoUnit">dePalace</target>
-      </effect>
-      <effect mergeMode="remove" type="Data" amount="3.00" subtype="BuildLimit" relativity="Absolute">
-        <target type="ProtoUnit">deTower</target>
       </effect>
     </effects>
   </tech>
@@ -2569,13 +2322,6 @@
       </effect>
     </effects>
   </tech>
-  <tech name="DERevolutionHungaryMaltese">
-    <effects>
-      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
-        <target type="ProtoUnit">Outpost</target>
-      </effect>
-    </effects>
-  </tech>
   <tech name="DEHCUnlockFort3">
     <effects>
       <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
@@ -2984,13 +2730,6 @@
       </effect>
     </effects>
   </tech>
-  <tech name="DEHCREVArmfeltsAutonomy">
-    <effects>
-      <effect mergeMode="remove" type="Data" amount="4.00" subtype="BuildLimit" relativity="Absolute">
-        <target type="ProtoUnit">Blockhouse</target>
-      </effect>
-    </effects>
-  </tech>
   <tech name="DEHCREVCitizenshipHaiti">
     <effects>
       <effect mergeMode="remove" type="Data" amount="1.20" subtype="BuildLimit" relativity="BasePercent">
@@ -3021,12 +2760,6 @@
       </effect>
       <effect mergeMode="remove" type="Data" amount="-1.00" subtype="BuildLimit" relativity="Override">
         <target type="ProtoUnit">deNatMercEvzone</target>
-      </effect>
-      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
-        <target type="ProtoUnit">Outpost</target>
-      </effect>
-      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
-        <target type="ProtoUnit">Blockhouse</target>
       </effect>
       <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Override">
         <target type="ProtoUnit">deNatMercBoyar</target>
@@ -3087,16 +2820,6 @@
       </effect>
     </effects>
   </tech>
-  <tech name="DEHCREVLegionHungarian">
-    <effects>
-      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
-        <target type="ProtoUnit">Outpost</target>
-      </effect>
-      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
-        <target type="ProtoUnit">Blockhouse</target>
-      </effect>
-    </effects>
-  </tech>
   <tech name="DEHCREVTrattoria">
     <effects>
       <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
@@ -3114,81 +2837,8 @@
       </effect>
     </effects>
   </tech>
-  <tech name="DEHCREVRussianExpArmy">
-    <effects>
-      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
-        <target type="ProtoUnit">Outpost</target>
-      </effect>
-      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
-        <target type="ProtoUnit">Blockhouse</target>
-      </effect>
-    </effects>
-  </tech>
-  <tech name="DEHCREVShipGrenadiersRepeat">
-    <effects>
-      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
-        <target type="ProtoUnit">Outpost</target>
-      </effect>
-      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
-        <target type="ProtoUnit">Blockhouse</target>
-      </effect>
-    </effects>
-  </tech>
-  <tech name="DEHCREVShipFalconetsBalkan">
-    <effects>
-      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
-        <target type="ProtoUnit">Outpost</target>
-      </effect>
-      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
-        <target type="ProtoUnit">Blockhouse</target>
-      </effect>
-    </effects>
-  </tech>
-  <tech name="DEHCREVRidingSchool">
-    <effects>
-      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
-        <target type="ProtoUnit">Outpost</target>
-      </effect>
-      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
-        <target type="ProtoUnit">Blockhouse</target>
-      </effect>
-    </effects>
-  </tech>
-  <tech name="DEHCREVCavalryCombat">
-    <effects>
-      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
-        <target type="ProtoUnit">Outpost</target>
-      </effect>
-      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
-        <target type="ProtoUnit">Blockhouse</target>
-      </effect>
-    </effects>
-  </tech>
-  <tech name="DEHCREVOutlawMercCombat">
-    <effects>
-      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
-        <target type="ProtoUnit">Outpost</target>
-      </effect>
-      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
-        <target type="ProtoUnit">Blockhouse</target>
-      </effect>
-    </effects>
-  </tech>
-  <tech name="DEHCREVShipCavArchers">
-    <effects>
-      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
-        <target type="ProtoUnit">Outpost</target>
-      </effect>
-      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
-        <target type="ProtoUnit">Blockhouse</target>
-      </effect>
-    </effects>
-  </tech>
   <tech name="DEHCExtensiveFortificationsPolish">
     <effects>
-      <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="BasePercent">
-        <target type="ProtoUnit">Outpost</target>
-      </effect>
       <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
         <target type="ProtoUnit">FortFrontier</target>
       </effect>
@@ -3320,16 +2970,6 @@
       </effect>
       <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Override">
         <target type="ProtoUnit">deNatMercRoyalArquebusier</target>
-      </effect>
-    </effects>
-  </tech>
-  <tech name="DEHCREVHonved">
-    <effects>
-      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
-        <target type="ProtoUnit">Outpost</target>
-      </effect>
-      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
-        <target type="ProtoUnit">Blockhouse</target>
       </effect>
     </effects>
   </tech>
@@ -3475,16 +3115,6 @@
       </effect>
     </effects>
   </tech>
-  <tech name="DEHCREVHandMortar">
-    <effects>
-      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
-        <target type="ProtoUnit">Outpost</target>
-      </effect>
-      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
-        <target type="ProtoUnit">Blockhouse</target>
-      </effect>
-    </effects>
-  </tech>
   <tech name="DEIndependenceEuropeans">
     <effects>
       <effect mergeMode="remove" type="Data" amount="2.00" subtype="BuildLimit" relativity="Assign">
@@ -3600,6 +3230,37 @@
       <effect mergeMode="remove" type="Data" amount="1.50" subtype="BuildLimit" relativity="BasePercent">
         <target type="ProtoUnit">AbstractDefensiveBuilding</target>
       </effect>
+      <!-- Restore the stock bonus only for towers. Other buildings in this class keep their mod limits. -->
+      <effect mergeMode="add" type="Data" amount="1.50" subtype="BuildLimit" relativity="BasePercent">
+        <target type="ProtoUnit">Blockhouse</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="1.50" subtype="BuildLimit" relativity="BasePercent">
+        <target type="ProtoUnit">Outpost</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="1.50" subtype="BuildLimit" relativity="BasePercent">
+        <target type="ProtoUnit">WarHut</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="1.50" subtype="BuildLimit" relativity="BasePercent">
+        <target type="ProtoUnit">NoblesHut</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="1.50" subtype="BuildLimit" relativity="BasePercent">
+        <target type="ProtoUnit">YPOutpostAsian</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="1.50" subtype="BuildLimit" relativity="BasePercent">
+        <target type="ProtoUnit">ypCastle</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="1.50" subtype="BuildLimit" relativity="BasePercent">
+        <target type="ProtoUnit">deIncaStronghold</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="1.50" subtype="BuildLimit" relativity="BasePercent">
+        <target type="ProtoUnit">deOutpostAfrican</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="1.50" subtype="BuildLimit" relativity="BasePercent">
+        <target type="ProtoUnit">deTower</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="1.50" subtype="BuildLimit" relativity="BasePercent">
+        <target type="ProtoUnit">deOutpostAsianTreasure</target>
+      </effect>
     </effects>
   </tech>
   <tech name="DEIndependenceInca">
@@ -3657,26 +3318,6 @@
       </effect>
       <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
         <target type="ProtoUnit">ypSPCDaimyoTadaoki</target>
-      </effect>
-    </effects>
-  </tech>
-  <tech name="DENatHabsburgHajduks">
-    <effects>
-      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
-        <target type="ProtoUnit">Outpost</target>
-      </effect>
-      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
-        <target type="ProtoUnit">Blockhouse</target>
-      </effect>
-    </effects>
-  </tech>
-  <tech name="DENatHabsburgMagyarHussars">
-    <effects>
-      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
-        <target type="ProtoUnit">Outpost</target>
-      </effect>
-      <effect mergeMode="remove" type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
-        <target type="ProtoUnit">Blockhouse</target>
       </effect>
     </effects>
   </tech>

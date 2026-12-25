@@ -2,9 +2,6 @@
   <Unit name="Bank" mergeMode="modify">
     <buildlimit>99</buildlimit>
   </Unit>
-  <Unit name="Blockhouse" mergeMode="modify">
-    <buildlimit>99</buildlimit>
-  </Unit>
   <Unit name="BloodFactory" mergeMode="modify">
     <buildlimit>99</buildlimit>
   </Unit>
@@ -181,9 +178,6 @@
   </Unit>
   <Unit name="deIncaDog" mergeMode="modify">
     <buildlimit>200</buildlimit>
-  </Unit>
-  <Unit name="deIncaStronghold" mergeMode="modify">
-    <buildlimit>99</buildlimit>
   </Unit>
   <Unit name="deIncaWarChief" mergeMode="modify">
     <buildlimit>200</buildlimit>
@@ -514,12 +508,6 @@
   <Unit name="deOutlawWhalingShip" mergeMode="modify">
     <buildlimit>200</buildlimit>
   </Unit>
-  <Unit name="deOutpostAfrican" mergeMode="modify">
-    <buildlimit>99</buildlimit>
-  </Unit>
-  <Unit name="deOutpostAsianTreasure" mergeMode="modify">
-    <buildlimit>99</buildlimit>
-  </Unit>
   <Unit name="dePadre" mergeMode="modify">
     <buildlimit>200</buildlimit>
   </Unit>
@@ -681,9 +669,6 @@
     <buildlimit>99</buildlimit>
   </Unit>
   <Unit name="deTorpGeneric" mergeMode="modify">
-    <buildlimit>99</buildlimit>
-  </Unit>
-  <Unit name="deTower" mergeMode="modify">
     <buildlimit>99</buildlimit>
   </Unit>
   <Unit name="deUniversity" mergeMode="modify">
@@ -902,12 +887,6 @@
   <Unit name="NatTracker" mergeMode="modify">
     <buildlimit>200</buildlimit>
   </Unit>
-  <Unit name="NoblesHut" mergeMode="modify">
-    <buildlimit>99</buildlimit>
-  </Unit>
-  <Unit name="Outpost" mergeMode="modify">
-    <buildlimit>99</buildlimit>
-  </Unit>
   <Unit name="PetBear" mergeMode="modify">
     <buildlimit>200</buildlimit>
   </Unit>
@@ -974,9 +953,6 @@
   <Unit name="SPCFireship" mergeMode="modify">
     <buildlimit>200</buildlimit>
   </Unit>
-  <Unit name="SPCIncaOutpost" mergeMode="modify">
-    <buildlimit>99</buildlimit>
-  </Unit>
   <Unit name="SPCXPCampfire" mergeMode="modify">
     <buildlimit>99</buildlimit>
   </Unit>
@@ -1037,9 +1013,6 @@
   <Unit name="WarDog" mergeMode="modify">
     <buildlimit>200</buildlimit>
   </Unit>
-  <Unit name="WarHut" mergeMode="modify">
-    <buildlimit>99</buildlimit>
-  </Unit>
   <Unit name="xpAztecWarchief" mergeMode="modify">
     <buildlimit>200</buildlimit>
   </Unit>
@@ -1083,18 +1056,6 @@
     <buildlimit>200</buildlimit>
   </Unit>
   <Unit name="ypBankAsian" mergeMode="modify">
-    <buildlimit>99</buildlimit>
-  </Unit>
-  <Unit name="ypCastle" mergeMode="modify">
-    <buildlimit>99</buildlimit>
-  </Unit>
-  <Unit name="ypCastleIndians" mergeMode="modify">
-    <buildlimit>99</buildlimit>
-  </Unit>
-  <Unit name="ypCastleJapanese" mergeMode="modify">
-    <buildlimit>99</buildlimit>
-  </Unit>
-  <Unit name="ypCastleRegicide" mergeMode="modify">
     <buildlimit>99</buildlimit>
   </Unit>
   <Unit name="ypCatamaran" mergeMode="modify">
@@ -1304,9 +1265,6 @@
   <Unit name="ypOrca" mergeMode="modify">
     <buildlimit>200</buildlimit>
   </Unit>
-  <Unit name="YPOutpostAsian" mergeMode="modify">
-    <buildlimit>99</buildlimit>
-  </Unit>
   <Unit name="ypPetKomodoDragon" mergeMode="modify">
     <buildlimit>200</buildlimit>
   </Unit>
@@ -1378,15 +1336,6 @@
   <Unit name="YPSPCCoinWagon" mergeMode="modify">
     <buildlimit>200</buildlimit>
   </Unit>
-  <Unit name="ypSPCIshidaCastle" mergeMode="modify">
-    <buildlimit>99</buildlimit>
-  </Unit>
-  <Unit name="ypSPCJapaneseOutpost" mergeMode="modify">
-    <buildlimit>99</buildlimit>
-  </Unit>
-  <Unit name="ypSPCNoblesHut" mergeMode="modify">
-    <buildlimit>99</buildlimit>
-  </Unit>
   <Unit name="YPSPCTreasureShip" mergeMode="modify">
     <buildlimit>99</buildlimit>
   </Unit>
@@ -1398,9 +1347,6 @@
   </Unit>
   <Unit name="YPSPCTreasureShipStage3" mergeMode="modify">
     <buildlimit>200</buildlimit>
-  </Unit>
-  <Unit name="ypSPCWarHut" mergeMode="modify">
-    <buildlimit>99</buildlimit>
   </Unit>
   <Unit name="ypTekkousen" mergeMode="modify">
     <buildlimit>200</buildlimit>
