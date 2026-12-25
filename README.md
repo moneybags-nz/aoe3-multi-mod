@@ -1,6 +1,6 @@
 # AoE3 Multi Mod
 
-A local mod for **Age of Empires III: Definitive Edition** on Windows. Start a Skirmish with all 500 population slots available, build a 40-card deck, and gather from larger resource deposits. The mod appears in the game as **40 Card Decks**.
+A local mod for **Age of Empires III: Definitive Edition** on Windows. Start a Skirmish with all 300 population slots available, build a 40-card deck, and gather from larger resource deposits. The mod appears in the game as **40 Card Decks**.
 
 **[Download the latest version (ZIP)](https://github.com/moneybags-nz/aoe3-multi-mod/archive/refs/heads/main.zip)** · [Installation](#installation) · [Quick check](#quick-check)
 
@@ -10,7 +10,7 @@ The settings apply to players and AI across all 24 playable civilizations.
 
 | Setting | Effect |
 | --- | --- |
-| Starting population capacity | 500. You can train units without building houses. Buildings still provide their other benefits. |
+| Population cap | 300 per player from the start. You can train units without building houses. Buildings still provide their other benefits. |
 | Home City decks | Up to 40 cards, with 10 per Age. Normal shipment costs and repeat limits still apply. |
 | Buildings | 99 per limited building type once unlocked. |
 | Units | 200 per limited unit type. Shared limits still apply, and unlimited units stay unlimited. |
@@ -32,7 +32,7 @@ A standard settler chops **1 wood per second** before upgrades. With 3,000 wood 
 
 ### Quick check
 
-- At the start of the match, the population display should show **500** as the capacity.
+- At the start of the match, the population display should show **300** as the capacity.
 - Select an untouched tree. It should show **3,000 wood**.
 - Select an untouched standard berry bush. It should contain **5,000 food**.
 - Open **Home City → Deck Builder** to check the 40-card limit. Existing decks keep the cards you chose.

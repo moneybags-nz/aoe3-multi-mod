@@ -7,7 +7,7 @@
       <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
         <target type="ProtoUnit">Settler</target>
       </effect>
-      <effect mergeMode="add" type="Data" amount="500.00" subtype="PopulationCap" relativity="Absolute">
+      <effect mergeMode="add" type="Data" amount="300.00" subtype="PopulationCap" relativity="Absolute">
         <target type="Player" />
       </effect>
       <effect mergeMode="add" type="Data" amount="2.00" subtype="AutoGatherBonus" relativity="Assign">
@@ -20,7 +20,7 @@
       <effect mergeMode="remove" type="Data" amount="10.00" subtype="PopulationCapExtra" relativity="Absolute">
         <target type="Player" />
       </effect>
-      <effect mergeMode="add" type="Data" amount="500.00" subtype="PopulationCap" relativity="Absolute">
+      <effect mergeMode="add" type="Data" amount="300.00" subtype="PopulationCap" relativity="Absolute">
         <target type="Player" />
       </effect>
       <effect mergeMode="add" type="Data" amount="2.00" subtype="AutoGatherBonus" relativity="Assign">
@@ -36,7 +36,7 @@
       <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
         <target type="ProtoUnit">Settler</target>
       </effect>
-      <effect mergeMode="add" type="Data" amount="500.00" subtype="PopulationCap" relativity="Absolute">
+      <effect mergeMode="add" type="Data" amount="300.00" subtype="PopulationCap" relativity="Absolute">
         <target type="Player" />
       </effect>
       <effect mergeMode="add" type="Data" amount="2.00" subtype="AutoGatherBonus" relativity="Assign">
@@ -55,7 +55,7 @@
       <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
         <target type="ProtoUnit">Factory</target>
       </effect>
-      <effect mergeMode="add" type="Data" amount="500.00" subtype="PopulationCap" relativity="Absolute">
+      <effect mergeMode="add" type="Data" amount="300.00" subtype="PopulationCap" relativity="Absolute">
         <target type="Player" />
       </effect>
       <effect mergeMode="add" type="Data" amount="2.00" subtype="AutoGatherBonus" relativity="Assign">
@@ -68,7 +68,7 @@
       <effect mergeMode="remove" type="Data" amount="-74.00" subtype="BuildLimit" relativity="Absolute">
         <target type="ProtoUnit">Settler</target>
       </effect>
-      <effect mergeMode="add" type="Data" amount="500.00" subtype="PopulationCap" relativity="Absolute">
+      <effect mergeMode="add" type="Data" amount="300.00" subtype="PopulationCap" relativity="Absolute">
         <target type="Player" />
       </effect>
       <effect mergeMode="add" type="Data" amount="2.00" subtype="AutoGatherBonus" relativity="Assign">
@@ -84,7 +84,7 @@
       <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
         <target type="ProtoUnit">deHacienda</target>
       </effect>
-      <effect mergeMode="add" type="Data" amount="500.00" subtype="PopulationCap" relativity="Absolute">
+      <effect mergeMode="add" type="Data" amount="300.00" subtype="PopulationCap" relativity="Absolute">
         <target type="Player" />
       </effect>
       <effect mergeMode="add" type="Data" amount="2.00" subtype="AutoGatherBonus" relativity="Assign">
@@ -97,7 +97,7 @@
       <effect mergeMode="remove" type="Data" amount="200.00" subtype="PopulationCap" relativity="Absolute">
         <target type="Player" />
       </effect>
-      <effect mergeMode="add" type="Data" amount="500.00" subtype="PopulationCap" relativity="Absolute">
+      <effect mergeMode="add" type="Data" amount="300.00" subtype="PopulationCap" relativity="Absolute">
         <target type="Player" />
       </effect>
       <effect mergeMode="add" type="Data" amount="2.00" subtype="AutoGatherBonus" relativity="Assign">
@@ -821,7 +821,7 @@
       <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
         <target type="ProtoUnit">SettlerNative</target>
       </effect>
-      <effect mergeMode="add" type="Data" amount="500.00" subtype="PopulationCap" relativity="Absolute">
+      <effect mergeMode="add" type="Data" amount="300.00" subtype="PopulationCap" relativity="Absolute">
         <target type="Player" />
       </effect>
       <effect mergeMode="add" type="Data" amount="2.00" subtype="AutoGatherBonus" relativity="Assign">
@@ -929,7 +929,7 @@
       <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
         <target type="ProtoUnit">Settler</target>
       </effect>
-      <effect mergeMode="add" type="Data" amount="500.00" subtype="PopulationCap" relativity="Absolute">
+      <effect mergeMode="add" type="Data" amount="300.00" subtype="PopulationCap" relativity="Absolute">
         <target type="Player" />
       </effect>
       <effect mergeMode="add" type="Data" amount="2.00" subtype="AutoGatherBonus" relativity="Assign">
@@ -1450,7 +1450,7 @@
       <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
         <target type="ProtoUnit">SettlerWagon</target>
       </effect>
-      <effect mergeMode="add" type="Data" amount="500.00" subtype="PopulationCap" relativity="Absolute">
+      <effect mergeMode="add" type="Data" amount="300.00" subtype="PopulationCap" relativity="Absolute">
         <target type="Player" />
       </effect>
       <effect mergeMode="add" type="Data" amount="2.00" subtype="AutoGatherBonus" relativity="Assign">
@@ -1882,7 +1882,7 @@
       <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
         <target type="ProtoUnit">Market</target>
       </effect>
-      <effect mergeMode="add" type="Data" amount="500.00" subtype="PopulationCap" relativity="Absolute">
+      <effect mergeMode="add" type="Data" amount="300.00" subtype="PopulationCap" relativity="Absolute">
         <target type="Player" />
       </effect>
       <effect mergeMode="add" type="Data" amount="2.00" subtype="AutoGatherBonus" relativity="Assign">
@@ -2117,7 +2117,7 @@
       <effect mergeMode="add" type="Data" amount="99.00" subtype="BuildLimit" relativity="Assign">
         <target type="ProtoUnit">deTavern</target>
       </effect>
-      <effect mergeMode="add" type="Data" amount="500.00" subtype="PopulationCap" relativity="Absolute">
+      <effect mergeMode="add" type="Data" amount="300.00" subtype="PopulationCap" relativity="Absolute">
         <target type="Player" />
       </effect>
       <effect mergeMode="add" type="Data" amount="2.00" subtype="AutoGatherBonus" relativity="Assign">
@@ -3237,7 +3237,7 @@
       <effect mergeMode="add" type="Data" amount="200.00" subtype="BuildLimit" relativity="Assign">
         <target type="ProtoUnit">deConsulateJanissary</target>
       </effect>
-      <effect mergeMode="add" type="Data" amount="500.00" subtype="PopulationCap" relativity="Absolute">
+      <effect mergeMode="add" type="Data" amount="300.00" subtype="PopulationCap" relativity="Absolute">
         <target type="Player" />
       </effect>
       <effect mergeMode="add" type="Data" amount="2.00" subtype="AutoGatherBonus" relativity="Assign">
@@ -3699,7 +3699,7 @@
   </tech>
   <tech name="Age0British">
     <effects>
-      <effect mergeMode="add" type="Data" amount="500.00" subtype="PopulationCap" relativity="Absolute">
+      <effect mergeMode="add" type="Data" amount="300.00" subtype="PopulationCap" relativity="Absolute">
         <target type="Player" />
       </effect>
       <effect mergeMode="add" type="Data" amount="2.00" subtype="AutoGatherBonus" relativity="Assign">
@@ -3709,7 +3709,7 @@
   </tech>
   <tech name="Age0Portuguese">
     <effects>
-      <effect mergeMode="add" type="Data" amount="500.00" subtype="PopulationCap" relativity="Absolute">
+      <effect mergeMode="add" type="Data" amount="300.00" subtype="PopulationCap" relativity="Absolute">
         <target type="Player" />
       </effect>
       <effect mergeMode="add" type="Data" amount="2.00" subtype="AutoGatherBonus" relativity="Assign">
@@ -3719,7 +3719,7 @@
   </tech>
   <tech name="Age0XPIroquois">
     <effects>
-      <effect mergeMode="add" type="Data" amount="500.00" subtype="PopulationCap" relativity="Absolute">
+      <effect mergeMode="add" type="Data" amount="300.00" subtype="PopulationCap" relativity="Absolute">
         <target type="Player" />
       </effect>
       <effect mergeMode="add" type="Data" amount="2.00" subtype="AutoGatherBonus" relativity="Assign">
@@ -3729,7 +3729,7 @@
   </tech>
   <tech name="Age0XPAztec">
     <effects>
-      <effect mergeMode="add" type="Data" amount="500.00" subtype="PopulationCap" relativity="Absolute">
+      <effect mergeMode="add" type="Data" amount="300.00" subtype="PopulationCap" relativity="Absolute">
         <target type="Player" />
       </effect>
       <effect mergeMode="add" type="Data" amount="2.00" subtype="AutoGatherBonus" relativity="Assign">
@@ -3739,7 +3739,7 @@
   </tech>
   <tech name="YPAge0Japanese">
     <effects>
-      <effect mergeMode="add" type="Data" amount="500.00" subtype="PopulationCap" relativity="Absolute">
+      <effect mergeMode="add" type="Data" amount="300.00" subtype="PopulationCap" relativity="Absolute">
         <target type="Player" />
       </effect>
       <effect mergeMode="add" type="Data" amount="2.00" subtype="AutoGatherBonus" relativity="Assign">
@@ -3749,7 +3749,7 @@
   </tech>
   <tech name="YPAge0Chinese">
     <effects>
-      <effect mergeMode="add" type="Data" amount="500.00" subtype="PopulationCap" relativity="Absolute">
+      <effect mergeMode="add" type="Data" amount="300.00" subtype="PopulationCap" relativity="Absolute">
         <target type="Player" />
       </effect>
       <effect mergeMode="add" type="Data" amount="2.00" subtype="AutoGatherBonus" relativity="Assign">
@@ -3759,7 +3759,7 @@
   </tech>
   <tech name="YPAge0Indians">
     <effects>
-      <effect mergeMode="add" type="Data" amount="500.00" subtype="PopulationCap" relativity="Absolute">
+      <effect mergeMode="add" type="Data" amount="300.00" subtype="PopulationCap" relativity="Absolute">
         <target type="Player" />
       </effect>
       <effect mergeMode="add" type="Data" amount="2.00" subtype="AutoGatherBonus" relativity="Assign">
@@ -3769,7 +3769,7 @@
   </tech>
   <tech name="DEAge0Ethiopian">
     <effects>
-      <effect mergeMode="add" type="Data" amount="500.00" subtype="PopulationCap" relativity="Absolute">
+      <effect mergeMode="add" type="Data" amount="300.00" subtype="PopulationCap" relativity="Absolute">
         <target type="Player" />
       </effect>
       <effect mergeMode="add" type="Data" amount="2.00" subtype="AutoGatherBonus" relativity="Assign">
@@ -3779,7 +3779,7 @@
   </tech>
   <tech name="DEAge0Hausa">
     <effects>
-      <effect mergeMode="add" type="Data" amount="500.00" subtype="PopulationCap" relativity="Absolute">
+      <effect mergeMode="add" type="Data" amount="300.00" subtype="PopulationCap" relativity="Absolute">
         <target type="Player" />
       </effect>
       <effect mergeMode="add" type="Data" amount="2.00" subtype="AutoGatherBonus" relativity="Assign">
@@ -3789,7 +3789,7 @@
   </tech>
   <tech name="DEAge0Maltese">
     <effects>
-      <effect mergeMode="add" type="Data" amount="500.00" subtype="PopulationCap" relativity="Absolute">
+      <effect mergeMode="add" type="Data" amount="300.00" subtype="PopulationCap" relativity="Absolute">
         <target type="Player" />
       </effect>
       <effect mergeMode="add" type="Data" amount="2.00" subtype="AutoGatherBonus" relativity="Assign">
@@ -3799,7 +3799,7 @@
   </tech>
   <tech name="DEAge0Danish">
     <effects>
-      <effect mergeMode="add" type="Data" amount="500.00" subtype="PopulationCap" relativity="Absolute">
+      <effect mergeMode="add" type="Data" amount="300.00" subtype="PopulationCap" relativity="Absolute">
         <target type="Player" />
       </effect>
       <effect mergeMode="add" type="Data" amount="2.00" subtype="AutoGatherBonus" relativity="Assign">
