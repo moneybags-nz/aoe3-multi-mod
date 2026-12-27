@@ -96,6 +96,8 @@ The widget compares the [Steam build checked for this mod](.github/steam-build.t
 - **Builds differ** means the game data needs another check. The mod may still work.
 - **Check unavailable** means the latest Steam build could not be confirmed.
 
+When the builds differ, the workflow opens a [GitHub issue](https://github.com/moneybags-nz/aoe3-multi-mod/issues) with both IDs, patch notes and a verification checklist. It opens only one issue per pair of IDs, even if the issue is later closed. Failed lookups never create issues.
+
 After checking the mod against a new game build, update [`.github/steam-build.txt`](.github/steam-build.txt) with its Steam build ID. The automatic check never changes this value.
 
 The mod uses [additive data files](https://support.ageofempires.com/hc/en-us/articles/360062106732-Additive-Data-Mods) and a [Skirmish AI loader](https://aoe3mc.github.io/ai-guide/getting-started/) that loads the game's own AI scripts. Its settings were checked against game build `100.19.18806.0` using the installed game data. In-game behavior has not been verified. Game updates and custom scenarios can change the results.

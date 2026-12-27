@@ -1,6 +1,7 @@
-"""Render the README widget for the public Steam branch of AoE3 DE."""
+"""Render the README widget and pass verified build IDs to GitHub Actions."""
 
 import json
+import os
 import re
 import sys
 import time
@@ -75,6 +76,9 @@ def main():
     checked = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     Path(sys.argv[1]).write_text(widget(mod, steam, checked), encoding="utf-8")
     print(f"Mod build {mod}, Steam public build {steam or 'unknown'}, checked {checked}")
+    if steam is not None and os.environ.get("GITHUB_OUTPUT"):
+        with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
+            print(f"mod={mod}\nsteam={steam}", file=output)
     return 1 if steam is None else 0
 
 

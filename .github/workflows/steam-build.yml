@@ -9,6 +9,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 concurrency:
   group: steam-build-widget
@@ -26,6 +27,14 @@ jobs:
       - name: Compare the mod with Steam's public build
         id: render
         run: python3 .github/steam_build.py "$RUNNER_TEMP/steam-build.svg"
+
+      - name: Open an issue for a new build mismatch
+        if: steps.render.outputs.steam != '' && steps.render.outputs.steam != steps.render.outputs.mod
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MOD_BUILD: ${{ steps.render.outputs.mod }}
+          STEAM_BUILD: ${{ steps.render.outputs.steam }}
+        run: python3 -B .github/build_issue.py
 
       # A failed lookup still produces an unavailable widget to replace stale results.
       - name: Publish the widget on its own branch
