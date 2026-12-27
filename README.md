@@ -12,7 +12,7 @@ This local Windows mod supports all 24 playable civilizations in **Age of Empire
 **[⬇️ Download ZIP](https://github.com/moneybags-nz/aoe3-multi-mod/archive/refs/heads/main.zip)** · [🛠️ Installation](#installation) · [✅ Quick check](#quick-check) · [❓ FAQ](#faq) · [🤝 Contributing](contributing.md)
 
 > [!NOTE]
-> I used AI to help create **AoE3 Multi Mod**. I’ve tested it extensively in-game.
+> I used AI to help create **AoE3 Multi Mod**. Before publishing this repository, I tested the mod extensively in-game.
 
 ## Gameplay
 
