@@ -1,5 +1,8 @@
 # ⚔️ AoE3 Multi Mod
 
+> [!NOTE]
+> I used AI to help create **AoE3 Multi Mod**. I’ve tested it extensively in-game.
+
 <p align="center">
   <img src="AoE3%20Multi%20Mod/thumbnail.png" width="640" alt="AoE3 Multi Mod — a galleon and a coastal fort at sunset"><br>
   <a href="https://steamdb.info/app/933110/patchnotes/"><img src="https://raw.githubusercontent.com/moneybags-nz/aoe3-multi-mod/build-status/steam-build.svg" width="640" alt="Compare the mod's checked build with the public Steam build. Open SteamDB patch notes."></a>
@@ -90,7 +93,7 @@ To update, close the game, move the previous `AoE3 Multi Mod` folder outside `mo
 
 The mod keeps the AI target at **200 or lower** to reduce the risk of slowdowns in large matches. With five computer players, raising each target from 200 to 300 would let the AI plan for **500 extra population** across the map. Moving and fighting with larger armies can put more strain on the game, especially when a Treaty ends.
 
-The [AI script](AoE3%20Multi%20Mod/Game/AI/aiLoaderStandard.xs) sets this target deliberately. We also saw slowdowns during a Treaty with the AI already set to 200, so population alone doesn’t explain every slowdown.
+I set this target in the [AI script](AoE3%20Multi%20Mod/Game/AI/aiLoaderStandard.xs). I still saw slowdowns during a Treaty with the AI set to 200, so population alone doesn’t explain every slowdown.
 
 ### Why can an AI player go over 200?
 
@@ -102,7 +105,7 @@ Yes. In Skirmish and Treaty games, computer allies and opponents use the same ta
 
 ## Compatibility
 
-**AoE3 Multi Mod has been tested in-game.** Its settings were also checked against the installed game data for version `100.19.18806.0`. Game updates and custom scenarios can change the results.
+I checked the mod’s settings against the installed game data for version `100.19.18806.0`. Game updates and custom scenarios can change the results.
 
 The widget compares the [Steam build checked for this mod](.github/steam-build.txt) with the latest **public** build of AoE3 DE reported by the [SteamCMD API](https://www.steamcmd.net/). [GitHub Actions](https://github.com/moneybags-nz/aoe3-multi-mod/actions/workflows/steam-build.yml) checks daily at 06:17 UTC and after each code push. Click the widget for [SteamDB patch notes](https://steamdb.info/app/933110/patchnotes/).
 
