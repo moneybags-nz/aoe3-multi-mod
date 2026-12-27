@@ -1,8 +1,5 @@
 # ⚔️ AoE3 Multi Mod
 
-> [!NOTE]
-> I used AI to help create **AoE3 Multi Mod**. I’ve tested it extensively in-game.
-
 <p align="center">
   <img src="AoE3%20Multi%20Mod/thumbnail.png" width="640" alt="AoE3 Multi Mod — a galleon and a coastal fort at sunset"><br>
   <a href="https://steamdb.info/app/933110/patchnotes/"><img src="https://raw.githubusercontent.com/moneybags-nz/aoe3-multi-mod/build-status/steam-build.svg" width="640" alt="Compare the mod's checked build with the public Steam build. Open SteamDB patch notes."></a>
@@ -13,6 +10,9 @@ Build a **40-card Home City deck** and start your next Skirmish with **300 popul
 This local Windows mod supports all 24 playable civilizations in **Age of Empires III: Definitive Edition**. Look for **AoE3 Multi Mod** in the in-game Mods menu.
 
 **[⬇️ Download ZIP](https://github.com/moneybags-nz/aoe3-multi-mod/archive/refs/heads/main.zip)** · [🛠️ Installation](#installation) · [✅ Quick check](#quick-check) · [❓ FAQ](#faq) · [🤝 Contributing](contributing.md)
+
+> [!NOTE]
+> I used AI to help create **AoE3 Multi Mod**. I’ve tested it extensively in-game.
 
 ## Gameplay
 
