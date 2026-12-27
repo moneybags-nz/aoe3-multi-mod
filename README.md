@@ -9,7 +9,7 @@ Build a **40-card Home City deck** and start your next Skirmish with **300 popul
 
 This local Windows mod supports all 24 playable civilizations in **Age of Empires III: Definitive Edition**. Look for **AoE3 Multi Mod** in the in-game Mods menu.
 
-**[⬇️ Download ZIP](https://github.com/moneybags-nz/aoe3-multi-mod/archive/refs/heads/main.zip)** · [🛠️ Installation](#installation) · [✅ Quick check](#quick-check)
+**[⬇️ Download ZIP](https://github.com/moneybags-nz/aoe3-multi-mod/archive/refs/heads/main.zip)** · [🛠️ Installation](#installation) · [✅ Quick check](#quick-check) · [❓ FAQ](#faq) · [🤝 Contributing](contributing.md)
 
 ## Gameplay
 
@@ -39,10 +39,6 @@ The AI uses the tower build limit to calculate how far from its base to look for
 | Inca Stronghold | 1 |
 
 Civilization bonuses, cards and technologies can change these limits. Regional and scenario variants also use their own game defaults. Forts and other buildings outside this group keep their existing mod limits.
-
-### How the AI target works
-
-The game gives every player 300 housing slots. At startup, the standard Skirmish AI limits its combined budget for workers and military units to 200 population or its lower difficulty target. This applies to computer allies and opponents, including in Treaty games. Shipments and automatic spawns can take the AI above its target. The AI change skips campaigns and scenarios.
 
 ## Installation
 
@@ -88,7 +84,25 @@ mods/
 
 To update, close the game, move the previous `AoE3 Multi Mod` folder outside `mods` as a backup, then copy in the new folder. To return to standard rules, disable **AoE3 Multi Mod** in **Installed Mods** and restart. Back up your `savegame` folder before switching versions if you want to keep custom 40-card decks.
 
+## FAQ
+
+### Why doesn’t the AI aim for 300 population or more?
+
+The mod keeps the AI target at **200 or lower** to reduce the risk of slowdowns in large matches. With five computer players, raising each target from 200 to 300 would let the AI plan for **500 extra population** across the map. Moving and fighting with larger armies can put more strain on the game, especially when a Treaty ends.
+
+The [AI script](AoE3%20Multi%20Mod/Game/AI/aiLoaderStandard.xs) sets this target deliberately. We also saw slowdowns during a Treaty with the AI already set to 200, so population alone doesn’t explain every slowdown.
+
+### Why can an AI player go over 200?
+
+Every player gets **300 housing slots**. The AI uses its lower target to decide how many workers and military units to train. Shipments and automatic spawns can take it above that target.
+
+### Does the target apply to AI allies too?
+
+Yes. In Skirmish and Treaty games, computer allies and opponents use the same targets. Easy, Standard and Moderate keep their usual targets of 40, 70 and 120. Hard, Hardest and Extreme use 200. The AI change skips campaigns and scenarios.
+
 ## Compatibility
+
+**AoE3 Multi Mod has been tested in-game.** Its settings were also checked against the installed game data for version `100.19.18806.0`. Game updates and custom scenarios can change the results.
 
 The widget compares the [Steam build checked for this mod](.github/steam-build.txt) with the latest **public** build of AoE3 DE reported by the [SteamCMD API](https://www.steamcmd.net/). [GitHub Actions](https://github.com/moneybags-nz/aoe3-multi-mod/actions/workflows/steam-build.yml) checks daily at 06:17 UTC and after each code push. Click the widget for [SteamDB patch notes](https://steamdb.info/app/933110/patchnotes/).
 
@@ -100,6 +114,10 @@ When the builds differ, the workflow opens a [GitHub issue](https://github.com/m
 
 After checking the mod against a new game build, update [`.github/steam-build.txt`](.github/steam-build.txt) with its Steam build ID. The automatic check never changes this value.
 
-The mod uses [additive data files](https://support.ageofempires.com/hc/en-us/articles/360062106732-Additive-Data-Mods) and a [Skirmish AI loader](https://aoe3mc.github.io/ai-guide/getting-started/) that loads the game's own AI scripts. Its settings were checked against game build `100.19.18806.0` using the installed game data. In-game behavior has not been verified. Game updates and custom scenarios can change the results.
+The mod uses [additive data files](https://support.ageofempires.com/hc/en-us/articles/360062106732-Additive-Data-Mods) and a [Skirmish AI loader](https://aoe3mc.github.io/ai-guide/getting-started/) that loads the game's own AI scripts.
+
+## Contributing
+
+Anyone can contribute by submitting a pull request. Bug fixes, gameplay improvements and documentation updates are all welcome. See the [contributing guide](contributing.md) to get started.
 
 [MIT license](LICENSE)
