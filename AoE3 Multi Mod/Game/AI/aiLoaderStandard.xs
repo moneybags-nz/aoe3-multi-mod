@@ -26,7 +26,7 @@ void preInit()
          gMaxPop = 200;
          popManager();
       }
-      aiEcho("40 Card Decks AI population target = " + gMaxPop);
+      aiEcho("AoE3 Multi Mod AI population target = " + gMaxPop);
    }
 }
 

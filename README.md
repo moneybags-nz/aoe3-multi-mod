@@ -2,7 +2,7 @@
 
 Build a **40-card Home City deck** and start your next Skirmish with **300 population slots** available, no houses needed. Gather resources at **2× speed** and earn **double passive income**. Each computer player plans for up to **200 population**, depending on difficulty.
 
-This local Windows mod supports all 24 playable civilizations in **Age of Empires III: Definitive Edition**. Look for **40 Card Decks** in the in-game Mods menu.
+This local Windows mod supports all 24 playable civilizations in **Age of Empires III: Definitive Edition**. Look for **AoE3 Multi Mod** in the in-game Mods menu.
 
 **[⬇️ Download ZIP](https://github.com/moneybags-nz/aoe3-multi-mod/archive/refs/heads/main.zip)** · [🛠️ Installation](#installation) · [✅ Quick check](#quick-check)
 
@@ -41,18 +41,20 @@ The game gives every player 300 housing slots. At startup, the standard Skirmish
 
 ## Installation
 
+> **Upgrading from 40 Card Decks?** Close the game and move the old `40 Card Decks` folder out of `mods\local` before installing **AoE3 Multi Mod**. This keeps the game from loading both copies.
+
 1. Close the game. [Download the ZIP](https://github.com/moneybags-nz/aoe3-multi-mod/archive/refs/heads/main.zip) and extract it.
 2. Press **Win + R**, enter `%USERPROFILE%\Games\Age of Empires 3 DE`, and press **Enter**.
 3. Open the numbered folder for your active profile, then open `mods\local`. Create those folders if needed.
-4. Copy the **40 Card Decks** folder from inside `aoe3-multi-mod-main` into `local`. The file `info.json` should sit directly inside `40 Card Decks`.
-5. Launch the game and open **Tools → Mods → Installed Mods**. Enable **40 Card Decks** and disable overlapping data mods or other mods that replace `aiLoaderStandard.xs`.
+4. Copy the **AoE3 Multi Mod** folder from inside `aoe3-multi-mod-main` into `local`. The file `info.json` should sit directly inside `AoE3 Multi Mod`.
+5. Launch the game and open **Tools → Mods → Installed Mods**. Enable **AoE3 Multi Mod** and disable overlapping data mods or other mods that replace `aiLoaderStandard.xs`.
 6. Restart the game and start a **new Skirmish**. An older save may still contain Outpost construction plans from the previous version.
 
 ### Quick check
 
 - At the start of the match, the population display should show **300** as the capacity.
 - Check a standard Outpost before any build-limit bonuses apply. Its limit should be **7**.
-- If you use the AI debugger, check for `40 Card Decks AI population target = 200` on Hard or higher.
+- If you use the AI debugger, check for `AoE3 Multi Mod AI population target = 200` on Hard or higher.
 - Select an untouched tree. It should show **3,000 wood**.
 - Select an untouched standard berry bush. It should contain **5,000 food**.
 - Open **Home City → Deck Builder** to check the 40-card limit. Existing decks keep the cards you chose.
@@ -62,7 +64,7 @@ If the mod is missing, check the folder layout. An extra `aoe3-multi-mod-main` f
 ```text
 mods/
 └── local/
-    └── 40 Card Decks/
+    └── AoE3 Multi Mod/
         ├── info.json
         ├── Game/
         │   └── AI/
@@ -78,7 +80,7 @@ mods/
 
 ## Updating or removing the mod
 
-To update, close the game, move the previous `40 Card Decks` folder outside `mods` as a backup, then copy in the new folder. To return to standard rules, disable **40 Card Decks** in **Installed Mods** and restart. Back up your `savegame` folder before switching versions if you want to keep custom 40-card decks.
+To update, close the game, move the previous `AoE3 Multi Mod` folder outside `mods` as a backup, then copy in the new folder. To return to standard rules, disable **AoE3 Multi Mod** in **Installed Mods** and restart. Back up your `savegame` folder before switching versions if you want to keep custom 40-card decks.
 
 ## Compatibility
 
