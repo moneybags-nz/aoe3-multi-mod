@@ -1,25 +1,25 @@
-# AoE3 Multi Mod
+# ⚔️ AoE3 Multi Mod
 
-A local mod for **Age of Empires III: Definitive Edition** on Windows. Start a Skirmish with all 300 population slots available while each computer player plans for up to 200. The mod appears in the game as **40 Card Decks**.
+Build a **40-card Home City deck** and start your next Skirmish with **300 population slots** available, no houses needed. Gather resources at **2× speed** and earn **double passive income**. Each computer player plans for up to **200 population**, depending on difficulty.
 
-**[Download the latest version (ZIP)](https://github.com/moneybags-nz/aoe3-multi-mod/archive/refs/heads/main.zip)** · [Installation](#installation) · [Quick check](#quick-check)
+This local Windows mod supports all 24 playable civilizations in **Age of Empires III: Definitive Edition**. Look for **40 Card Decks** in the in-game Mods menu.
+
+**[⬇️ Download ZIP](https://github.com/moneybags-nz/aoe3-multi-mod/archive/refs/heads/main.zip)** · [🛠️ Installation](#installation) · [✅ Quick check](#quick-check)
 
 ## Gameplay
 
-The mod supports all 24 playable civilizations.
-
 | Setting | Effect |
 | --- | --- |
-| Human population cap | 300 from the start. You can train units without building houses. Buildings still provide their other benefits. |
-| Skirmish AI population target | 200 per computer player on Hard, Hardest and Extreme. Easy, Standard and Moderate keep their usual targets of 40, 70 and 120. |
-| Home City decks | Up to 40 cards, with 10 per Age. Normal shipment costs and repeat limits still apply. |
-| Outposts and equivalent towers | Standard build limits and upgrades for humans and AI. See [Tower limits](#tower-limits). |
-| Other buildings | 99 per limited building type once unlocked. |
-| Units | 200 per limited unit type. Shared limits still apply, and unlimited units stay unlimited. |
-| Trees | 3,000 wood per tree. Mango groves hold 25,000 wood. |
-| Other natural resources | 5× the stock in mines, berry bushes, hunts and fish. Livestock start with 5× their usual stock and have 5× the capacity. |
-| Gathering | 2× the usual gathering speed, including villagers and fishing boats. Resource upgrades still apply. |
-| Passive income | 2× automatic income from sources including banks, factories, trade routes and trickle cards. |
+| 👥 Human population cap | **300** from the start. You can train units without building houses. Buildings still provide their other benefits. |
+| 🤖 Skirmish AI target | **200** per computer player on Hard, Hardest and Extreme. Easy, Standard and Moderate keep their usual targets of 40, 70 and 120. |
+| 🃏 Home City decks | Up to **40 cards**, with 10 per Age. Normal shipment costs and repeat limits still apply. |
+| 🛡️ Outposts and equivalent towers | Standard build limits and upgrades for humans and AI. See [Tower limits](#tower-limits). |
+| 🏘️ Other buildings | **99** per limited building type once unlocked. |
+| 🪖 Units | **200** per limited unit type. Shared limits still apply, and unlimited units stay unlimited. |
+| 🌲 Trees | **3,000 wood** per tree. Mango groves hold 25,000 wood. |
+| ⛏️ Other natural resources | **5×** the stock in mines, berry bushes, hunts and fish. Livestock start with 5× their usual stock and have 5× the capacity. |
+| 🌾 Gathering | **2×** the usual gathering speed, including villagers and fishing boats. Resource upgrades still apply. |
+| 🪙 Passive income | **2×** automatic income from sources including banks, factories, trade routes and trickle cards. |
 
 A standard settler chops **1 wood per second** before upgrades. With 3,000 wood available, a standard tree lasts five times as long as in the base game with the same number of settlers.
 
@@ -35,7 +35,7 @@ The AI uses the tower build limit to calculate how far from its base to look for
 
 Civilization bonuses, cards and technologies can change these limits. Regional and scenario variants also use their own game defaults. Forts and other buildings outside this group keep their existing mod limits.
 
-### How the AI limit works
+### How the AI target works
 
 The game gives every player 300 housing slots. At startup, the standard Skirmish AI limits its combined budget for workers and military units to 200 population or its lower difficulty target. This applies to computer allies and opponents, including in Treaty games. Shipments and automatic spawns can take the AI above its target. The AI change skips campaigns and scenarios.
 
