@@ -1,5 +1,10 @@
 # ⚔️ AoE3 Multi Mod
 
+<p align="center">
+  <img src="AoE3%20Multi%20Mod/thumbnail.png" width="640" alt="AoE3 Multi Mod — a galleon and a coastal fort at sunset"><br>
+  <a href="https://steamdb.info/app/933110/patchnotes/"><img src="https://raw.githubusercontent.com/moneybags-nz/aoe3-multi-mod/build-status/steam-build.svg" width="640" alt="Compare the mod's checked build with the public Steam build. Open SteamDB patch notes."></a>
+</p>
+
 Build a **40-card Home City deck** and start your next Skirmish with **300 population slots** available, no houses needed. Gather resources at **2× speed** and earn **double passive income**. Each computer player plans for up to **200 population**, depending on difficulty.
 
 This local Windows mod supports all 24 playable civilizations in **Age of Empires III: Definitive Edition**. Look for **AoE3 Multi Mod** in the in-game Mods menu.
@@ -66,6 +71,7 @@ mods/
 └── local/
     └── AoE3 Multi Mod/
         ├── info.json
+        ├── thumbnail.png
         ├── Game/
         │   └── AI/
         │       └── aiLoaderStandard.xs
@@ -83,6 +89,14 @@ mods/
 To update, close the game, move the previous `AoE3 Multi Mod` folder outside `mods` as a backup, then copy in the new folder. To return to standard rules, disable **AoE3 Multi Mod** in **Installed Mods** and restart. Back up your `savegame` folder before switching versions if you want to keep custom 40-card decks.
 
 ## Compatibility
+
+The widget compares the [Steam build checked for this mod](.github/steam-build.txt) with the latest **public** build of AoE3 DE reported by the [SteamCMD API](https://www.steamcmd.net/). [GitHub Actions](https://github.com/moneybags-nz/aoe3-multi-mod/actions/workflows/steam-build.yml) checks daily at 06:17 UTC and after each code push. Click the widget for [SteamDB patch notes](https://steamdb.info/app/933110/patchnotes/).
+
+- **Builds match** means the game is on the same Steam build used to check the mod.
+- **Builds differ** means the game data needs another check. The mod may still work.
+- **Check unavailable** means the latest Steam build could not be confirmed.
+
+After checking the mod against a new game build, update [`.github/steam-build.txt`](.github/steam-build.txt) with its Steam build ID. The automatic check never changes this value.
 
 The mod uses [additive data files](https://support.ageofempires.com/hc/en-us/articles/360062106732-Additive-Data-Mods) and a [Skirmish AI loader](https://aoe3mc.github.io/ai-guide/getting-started/) that loads the game's own AI scripts. Its settings were checked against game build `100.19.18806.0` using the installed game data. In-game behavior has not been verified. Game updates and custom scenarios can change the results.
 

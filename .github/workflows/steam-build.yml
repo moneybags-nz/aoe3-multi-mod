@@ -1,0 +1,47 @@
+name: Steam build check
+
+on:
+  push:
+    branches-ignore: [build-status]
+  schedule:
+    - cron: '17 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: steam-build-widget
+  cancel-in-progress: false
+
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          ref: main
+
+      - name: Compare the mod with Steam's public build
+        id: render
+        run: python3 .github/steam_build.py "$RUNNER_TEMP/steam-build.svg"
+
+      # A failed lookup still produces an unavailable widget to replace stale results.
+      - name: Publish the widget on its own branch
+        if: ${{ !cancelled() && steps.render.outcome != 'skipped' }}
+        run: |
+          test -s "$RUNNER_TEMP/steam-build.svg"
+          if git ls-remote --exit-code --heads origin refs/heads/build-status; then
+            git fetch --depth=1 origin refs/heads/build-status
+            git switch --detach FETCH_HEAD
+          else
+            git switch --orphan build-status
+          fi
+          cp "$RUNNER_TEMP/steam-build.svg" steam-build.svg
+          git add -- steam-build.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name='github-actions[bot]' \
+              -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+              commit -m "Refresh AoE3 Steam build comparison"
+          git push origin HEAD:refs/heads/build-status
